@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project Azel — A Lost Saga · Ure Prefect</title>
+<meta name="description" content="Follow the independent effort to bring Panzer Dragoon Saga from Sega Saturn to Dreamcast. Episode comparisons, visual studies and the four-disc roadmap.">
+<style>
+:root{--ink:#0c0c14;--ivory:#faf3de;--gold:#eecb86;--muted:#bcbac4;--line:#343341;--sea:#86e3cf}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:22px}body{margin:0;background:var(--ink);color:var(--ivory);font:16px/1.6 system-ui,sans-serif}
+main,header,footer{width:min(1120px,90%);margin:auto}header,nav,footer,.bar,summary{display:flex;align-items:center;justify-content:space-between;gap:20px}
+header{height:86px}header img{width:140px;display:block}a{color:inherit;text-underline-offset:5px}nav a,summary,a.btn{text-decoration:none}a:hover,summary:hover{color:var(--gold)}
+nav,footer{font-size:14px}nav{gap:28px}.hero{position:relative;overflow:hidden;border-block:1px solid var(--line);background:linear-gradient(110deg,#10101c 30%,#21253c 70%,#644945)}
+#sky{position:absolute;height:100%;width:100%;inset:0}.intro{position:relative;padding:65px 0 86px;width:min(1120px,90%);margin:auto}
+small,.tag,dt{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+h1{margin:18px 0 0}h1 img{display:block;width:min(510px,95%);margin-left:-1.45%}
+h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16;margin:10px 0 18px}h2{font-size:clamp(34px,5vw,54px)}h3{font-size:29px}
+p{color:var(--muted);max-width:66ch;margin:8px 0 20px}.intro p{max-width:465px;margin:8px 0 32px;font-size:19px;color:var(--ivory);text-shadow:0 1px 5px #000}
+.btn{display:inline-block;padding:11px 19px;background:var(--gold);color:var(--ink);border-radius:3px;font-size:15px;font-weight:650}.btn:hover{color:black;background:var(--ivory)}
+section{padding:64px 0;border-bottom:1px solid var(--line)}.feature{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}
+dl{margin:0}dl div{padding:17px 0;border-bottom:1px solid var(--line)}dl div:first-child{padding-top:0}dl div:last-child{border:none}dd{margin:5px 0 0;color:#e2dfe3}dt{color:var(--sea)}
+.bar{flex-wrap:wrap;margin-bottom:20px}.buttons{display:flex;gap:6px;flex-wrap:wrap}button{cursor:pointer;border:1px solid var(--line);border-radius:30px;padding:8px 16px;color:var(--muted);background:none;font:inherit;font-size:14px}button[aria-pressed=true]{color:var(--ink);background:var(--gold)}
+details{border-top:1px solid var(--line)}summary{cursor:pointer;padding:20px 0;font-size:20px;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:'+';color:var(--gold)}details[open] summary:after{content:'−'}.tag{min-width:124px;color:var(--muted)}[data-status=Shown] .tag{color:var(--sea)}[data-status=Active] .tag{color:var(--gold)}summary strong{font-weight:500;flex:1}details p{margin:0 36px 24px 144px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:32px}article{border-top:2px solid #8d754e;padding-top:20px}article a,details a{color:var(--gold)}
+footer{padding:32px 0 55px;color:var(--muted);flex-wrap:wrap}
+@media(max-width:740px){.feature,.grid{grid-template-columns:1fr;gap:25px}nav{gap:14px;font-size:13px}header img{width:96px}header{height:72px}.intro{padding:46px 0 66px}.intro p{font-size:17px;max-width:90%}.hero{background:#161722}#sky{opacity:.45}summary{gap:8px;font-size:17px}.tag{font-size:10px;min-width:69px}details p{margin-left:0}section{padding:42px 0}.bar{gap:4px}button{padding:7px 11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><a href="https://prefect.ltd"><img src="prefect.svg" alt="Prefect"></a><nav><a href="#roadmap">Roadmap</a><a href="#studies">Studies</a><a href="#films">Films</a></nav></header>
+<div class="hero"><canvas id="sky" aria-hidden="true"></canvas><div class="intro">
+<small>A Lost Saga &nbsp; / &nbsp; Saturn to Dreamcast</small>
+<h1><img src="title.png" alt="Project Azel"></h1>
+<p>Can we bring Panzer Dragoon Saga to Dreamcast and keep the feel of the Saturn original?</p>
+<a class="btn" href="#current">Inside Episode 6 ↓</a></div></div>
+<main>
+<section class="feature" id="current"><div><small>In development &nbsp; / &nbsp; Disc 1</small>
+<h2>Finding Edge</h2><p>On the ruins lift, a strap crosses Edge’s jacket. Blue cuffs catch the light as he turns. Those few seconds give us a way to judge the character we see for hours in gameplay.</p>
+<p>Episode 6 follows that comparison into Enhanced mode, then asks a practical question. Can we switch off the Dreamcast, come back and pick up where we left off?</p></div>
+<dl><div><dt>Running in Flycast</dt><dd>640 × 480 gameplay, a VMU save and a return through Continue.</dd></div>
+<div><dt>Under review</dt><dd>Camera direction, foot contact, jacket contours and projected shadows.</dd></div>
+<div><dt>Next checkpoint</dt><dd>Verify both routes to the save point and test recovery when a save fails.</dd></div></dl></section>
+<section id="roadmap"><small>From first boot to four discs</small><div class="bar"><h2>Project roadmap</h2><div class="buttons" aria-label="Filter milestones"><button aria-pressed="true">All</button><button>Shown</button><button>Active</button><button>Planned</button></div></div>
+<details data-status="Shown"><summary><span class="tag">Shown</span><strong>01 &nbsp; Boot, title and opening movies</strong></summary><p>Episodes 1 and 2 follow the first Dreamcast boot through the title sequence and into the opening films. We compared aspect ratios, texture detail and 30 fps playback.</p></details>
+<details data-status="Shown"><summary><span class="tag">Shown</span><strong>02 &nbsp; A Lost Saga and the visual archive</strong></summary><p>Episode 3 brings the films together. The project archive indexes 80,651 source frames from the four discs, so we can return to the same shot when testing a change. <a href="#studies">Read the studies</a></p></details>
+<details data-status="Shown"><summary><span class="tag">Shown</span><strong>03 &nbsp; The ruins and first flight</strong></summary><p>Walk through the ruins, take the lift and fly above the excavation. Episode 4 slows down for a small detail that gives the place life, the split tips of the banners catching the wind.</p></details>
+<details data-status="Shown"><summary><span class="tag">Shown</span><strong>04 &nbsp; Eight battle lessons</strong></summary><p>Episode 5 compares the Saturn 3D Control Pad and Dreamcast controller. Across 51 simulation runs, all 221 recorded enemy HP changes matched. The paired emulator runs still showed a roughly 33 ms delay entering laser commands.</p></details>
+<details data-status="Active" open><summary><span class="tag">Active</span><strong>05 &nbsp; Save, return and refine the camera</strong></summary><p>Use the bridge as a landmark while the camera turns. Check that Edge keeps flying forward, then compare the saved position, facing and story flags after a cold boot. Real VMU testing is still ahead.</p></details>
+<details data-status="Active"><summary><span class="tag">Active</span><strong>06 &nbsp; Enhanced and Dream Mode</strong></summary><p>Enhanced uses the films to guide visual changes while preserving gameplay. Dream Mode explores ideas drawn from developer interviews. The first camera experiment keeps combat rules fixed while the view moves around the target.</p></details>
+<details data-status="Planned"><summary><span class="tag">Planned</span><strong>07 &nbsp; Finish Disc 1 and test on hardware</strong></summary><p>Connect the playable sections into an uninterrupted route. Test loading, frame timing, controller input, movies and VMU recovery on a physical Dreamcast using small CD-R builds.</p></details>
+<details data-status="Planned"><summary><span class="tag">Planned</span><strong>08 &nbsp; Discs 2–4 and a portable core</strong></summary><p>Carry saves through all three disc changes. Keep simulation code portable and test it independently of the Dreamcast renderer. The longer-term goal is a reproducible source release.</p></details>
+<details data-status="Planned"><summary><span class="tag">Planned</span><strong>09 &nbsp; Four story films and a physical edition</strong></summary><p>One film per disc would connect the cinematics with gameplay and key battles. The physical design goal is a four-disc case with illustrated sleeves and printed discs. Media capacity, production and permissions remain open questions.</p></details>
+</section>
+<section id="studies"><small>Inside the visual archive &nbsp; / &nbsp; 50 films</small><h2>What the frames tell us</h2>
+<p>These are our interpretations of the footage. Each study pairs a detail you can see with a change we can test.</p>
+<div class="grid">
+<article><small>01 &nbsp; The lift · frame 555</small><h3>Edge’s jacket</h3><p>In one standing pose, subdivision takes the visible body from 71 to 215 quads. The underlying skeleton stays the same. The test is whether the shoulder line reads more clearly in motion.</p></article>
+<article><small>02 &nbsp; The bridge · frame 1470</small><h3>A distant ridge</h3><p>Behind the stairs, pale rock breaks against the clouds. Can we keep that uneven outline visible during a turn without washing out the dark canyon below?</p></article>
+<article><small>03 &nbsp; The shaft · frame 1020</small><h3>The waterline</h3><p>White reflections break across green water in a stone chamber. The flight route shows no clear floor beneath the dragon. We’ll keep water where the reference supports it.</p></article></div></section>
+<section id="films"><small>Watch the comparisons</small><h2>Screening room</h2><div class="grid">
+<article><small>Episode 5</small><h3>Battle lessons</h3><a href="https://youtu.be/Sn9esZf8gVk">Watch on YouTube ↗</a></article>
+<article><small>Episode 4</small><h3>First gameplay</h3><a href="https://youtu.be/wac80DcGq3g">Watch on YouTube ↗</a></article>
+<article><small>Episode 3</small><h3>A Lost Saga</h3><a href="https://youtu.be/Ycm3gq_oE1c">Watch on YouTube ↗</a></article></div></section>
+</main>
+<footer><span>An independent preservation project by Ure Prefect · Unaffiliated with Sega.</span><a href="https://github.com/prefecture/project-azel">Roadmap on GitHub ↗</a></footer>
+<script>
+const canvas=document.querySelector('canvas'),c=canvas.getContext('2d')
+function draw(){
+ const w=canvas.clientWidth,h=canvas.clientHeight,d=Math.min(2,devicePixelRatio)
+ canvas.width=w*d;canvas.height=h*d;c.scale(d,d)
+ const x=w*.77,y=h*(w<740?.74:.4),r=Math.min(w*.1,105)
+ const halo=c.createRadialGradient(x,y,0,x,y,3*r)
+ halo.addColorStop(0,'#f1a56a99');halo.addColorStop(1,'#f1a56a00')
+ c.fillStyle=halo;c.fillRect(0,0,w,h)
+ c.strokeStyle='#ffe2af80';c.lineWidth=1
+ for(let i=0;i<3;i++){c.beginPath();c.arc(x,y,r*(1+i*.12),.12+i*.5,6.15+i*.4);c.stroke()}
+ c.fillStyle='#efcb91';c.beginPath();c.arc(x,y,r*.9,0,7);c.fill()
+ for(let j=0;j<24;j++){
+  const points=[]
+  for(let a=-1;a<w+20;a+=12){
+   const z=a/w,b=6*z+j*.08
+   const top=h*(.56+.022*j+.11*Math.sin(2.8*b)+.047*Math.cos(7*b)+.019*Math.sin(14*b)-.24*Math.exp(-((z-.87)**2)/.0017))
+   points.push([a,top])
+  }
+  c.beginPath();points.forEach(p=>c.lineTo(...p));c.lineTo(w,h);c.lineTo(0,h);c.closePath()
+  c.fillStyle='rgb('+(45-j)+','+(39-j)+','+(57-j)+')';c.fill()
+  c.strokeStyle='rgba(243,190,127,'+(.52-j*.018)+')';c.stroke()
+ }
+ const veil=c.createLinearGradient(0,0,w,0);veil.addColorStop(0,'#10101cfb');veil.addColorStop(.31,'#10101ce8');veil.addColorStop(.68,'#10101c00');c.fillStyle=veil;c.fillRect(0,0,w,h)
+}
+draw();addEventListener('resize',draw)
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',t===b))
+ document.querySelectorAll('details').forEach(t=>t.hidden=b.textContent!=='All'&&t.dataset.status!==b.textContent)
+})
+</script></body></html>
