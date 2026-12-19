@@ -2,7 +2,9 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Project Azel — A Lost Saga · Ure Prefect</title>
 <meta name="description" content="Follow the independent effort to bring Panzer Dragoon Saga from Sega Saturn to Dreamcast. Episode comparisons, visual studies and the four-disc roadmap.">
+<link rel="preload" href="SagaScreenClean-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Saga;src:url(SagaScreenClean-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
 :root{--ink:#0c0c14;--ivory:#faf3de;--gold:#eecb86;--muted:#bcbac4;--line:#343341;--sea:#86e3cf}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:22px}body{margin:0;background:var(--ink);color:var(--ivory);font:16px/1.6 system-ui,sans-serif}
 main,header,footer{width:min(1120px,90%);margin:auto}header,nav,footer,.bar,summary{display:flex;align-items:center;justify-content:space-between;gap:20px}
@@ -10,8 +12,8 @@ header{height:86px}header img{width:140px;display:block}a{color:inherit;text-und
 nav,footer{font-size:14px}nav{gap:28px}.hero{position:relative;overflow:hidden;border-block:1px solid var(--line);background:linear-gradient(110deg,#10101c 30%,#21253c 70%,#644945)}
 #sky{position:absolute;height:100%;width:100%;inset:0}.intro{position:relative;padding:65px 0 86px;width:min(1120px,90%);margin:auto}
 small,.tag,dt{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
-h1{margin:18px 0 0}h1 img{display:block;width:min(510px,95%);margin-left:-1.45%}
-h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.16;margin:10px 0 18px}h2{font-size:clamp(34px,5vw,54px)}h3{font-size:29px}
+h1{margin:18px 0 0}h1{color:var(--gold);font:400 min(14vw,88px)/1.22 Saga,monospace;text-shadow:2px 2px #16131d}
+h2,h3{font-family:Saga,monospace;font-weight:400;line-height:1.16;margin:10px 0 18px}h2{font-size:clamp(32px,5vw,48px);text-wrap:balance}h3{font-size:32px}
 p{color:var(--muted);max-width:66ch;margin:8px 0 20px}.intro p{max-width:465px;margin:8px 0 32px;font-size:19px;color:var(--ivory);text-shadow:0 1px 5px #000}
 .btn{display:inline-block;padding:11px 19px;background:var(--gold);color:var(--ink);border-radius:3px;font-size:15px;font-weight:650}.btn:hover{color:black;background:var(--ivory)}
 section{padding:64px 0;border-bottom:1px solid var(--line)}.feature{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}
@@ -22,13 +24,22 @@ details{border-top:1px solid var(--line)}summary{cursor:pointer;padding:20px 0;f
 footer{padding:32px 0 55px;color:var(--muted);flex-wrap:wrap}
 @media(max-width:740px){.feature,.grid{grid-template-columns:1fr;gap:25px}nav{gap:14px;font-size:13px}header img{width:96px}header{height:72px}.intro{padding:46px 0 66px}.intro p{font-size:17px;max-width:90%}.hero{background:#161722}#sky{opacity:.45}summary{gap:8px;font-size:17px}.tag{font-size:10px;min-width:69px}details p{margin-left:0}section{padding:42px 0}.bar{gap:4px}button{padding:7px 11px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.screening{display:grid;grid-template-columns:minmax(0,2fr) minmax(285px,1fr);gap:24px;align-items:start}
+iframe{display:block;width:100%;aspect-ratio:16/9;border:none;background:#000}
+.episodes{display:grid;gap:6px}.episodes a{display:flex;gap:14px;align-items:center;color:var(--ivory);padding:9px;border:1px solid transparent;text-decoration:none;line-height:1.28}
+.episodes a[aria-current=true],.episodes a:hover{border-color:var(--gold);background:#231f24}
+.episodes img{width:30%;aspect-ratio:16/9;object-fit:cover}.episodes small{display:block;margin-bottom:3px}
+#watch{display:inline-block;margin-top:12px;color:var(--gold)}.watchlink{margin-left:16px}
+@media(max-width:860px){.screening{grid-template-columns:1fr}.episodes img{max-width:120px}.watchlink{display:inline-block;margin:14px 0 0 14px}}
+@media(max-width:480px){.watchlink{display:block;margin-left:0}}
 </style></head><body>
 <header><a href="https://prefect.ltd"><img src="prefect.svg" alt="Prefect"></a><nav><a href="#roadmap">Roadmap</a><a href="#studies">Studies</a><a href="#films">Films</a></nav></header>
 <div class="hero"><canvas id="sky" aria-hidden="true"></canvas><div class="intro">
 <small>A Lost Saga &nbsp; / &nbsp; Saturn to Dreamcast</small>
-<h1><img src="title.png" alt="Project Azel"></h1>
+<h1>Project Azel</h1>
 <p>Can we bring Panzer Dragoon Saga to Dreamcast and keep the feel of the Saturn original?</p>
-<a class="btn" href="#current">Inside Episode 6 ↓</a></div></div>
+<a class="btn" href="#current">Inside Episode 6 ↓</a><a class="watchlink" href="#films">Watch the series ↓</a></div></div>
 <main>
 <section class="feature" id="current"><div><small>In development &nbsp; / &nbsp; Disc 1</small>
 <h2>Finding Edge</h2><p>On the ruins lift, a strap crosses Edge’s jacket. Blue cuffs catch the light as he turns. Those few seconds give us a way to judge the character we see for hours in gameplay.</p>
@@ -53,13 +64,33 @@ footer{padding:32px 0 55px;color:var(--muted);flex-wrap:wrap}
 <article><small>01 &nbsp; The lift · frame 555</small><h3>Edge’s jacket</h3><p>In one standing pose, subdivision takes the visible body from 71 to 215 quads. The underlying skeleton stays the same. The test is whether the shoulder line reads more clearly in motion.</p></article>
 <article><small>02 &nbsp; The bridge · frame 1470</small><h3>A distant ridge</h3><p>Behind the stairs, pale rock breaks against the clouds. Can we keep that uneven outline visible during a turn without washing out the dark canyon below?</p></article>
 <article><small>03 &nbsp; The shaft · frame 1020</small><h3>The waterline</h3><p>White reflections break across green water in a stone chamber. The flight route shows no clear floor beneath the dragon. We’ll keep water where the reference supports it.</p></article></div></section>
-<section id="films"><small>Watch the comparisons</small><h2>Screening room</h2><div class="grid">
-<article><small>Episode 5</small><h3>Battle lessons</h3><a href="https://youtu.be/Sn9esZf8gVk">Watch on YouTube ↗</a></article>
-<article><small>Episode 4</small><h3>First gameplay</h3><a href="https://youtu.be/wac80DcGq3g">Watch on YouTube ↗</a></article>
-<article><small>Episode 3</small><h3>A Lost Saga</h3><a href="https://youtu.be/Ycm3gq_oE1c">Watch on YouTube ↗</a></article></div></section>
+<section id="films"><small>Episodes 1–5</small><h2>Screening room</h2>
+<div class="screening"><div>
+<iframe id="player" loading="lazy" title="Episode 5 — The Art of Battle" src="https://www.youtube-nocookie.com/embed/Sn9esZf8gVk?rel=0" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+<a id="watch" href="https://youtu.be/Sn9esZf8gVk">Watch Episode 5 on YouTube ↗</a></div>
+<div class="episodes"><a href="https://youtu.be/Sn9esZf8gVk" aria-current="true"><img loading="lazy" src="https://i.ytimg.com/vi/Sn9esZf8gVk/mqdefault.jpg" alt=""><span><small>Episode 5</small>The Art of Battle</span></a>
+<a href="https://youtu.be/wac80DcGq3g" aria-current="false"><img loading="lazy" src="https://i.ytimg.com/vi/wac80DcGq3g/mqdefault.jpg" alt=""><span><small>Episode 4</small>First Gameplay</span></a>
+<a href="https://youtu.be/Ycm3gq_oE1c" aria-current="false"><img loading="lazy" src="https://i.ytimg.com/vi/Ycm3gq_oE1c/mqdefault.jpg" alt=""><span><small>Episode 3</small>A Lost Saga</span></a>
+<a href="https://youtu.be/1QSngPl_j9s" aria-current="false"><img loading="lazy" src="https://i.ytimg.com/vi/1QSngPl_j9s/mqdefault.jpg" alt=""><span><small>Episode 2</small>Can 30 FPS Keep the Saturn Look?</span></a>
+<a href="https://youtu.be/8bEThqh1hQQ" aria-current="false"><img loading="lazy" src="https://i.ytimg.com/vi/8bEThqh1hQQ/mqdefault.jpg" alt=""><span><small>Episode 1</small>Rebuilding Saga for Dreamcast</span></a>
+</div></div></section>
 </main>
-<footer><span>An independent preservation project by Ure Prefect · Unaffiliated with Sega.</span><a href="https://github.com/prefecture/project-azel">Roadmap on GitHub ↗</a></footer>
+<footer><span>An independent preservation project by Ure Prefect · Unaffiliated with Sega.</span><a href="https://prefect.ltd">prefect.ltd ↗</a></footer>
 <script>
+const player=document.querySelector('#player'),watch=document.querySelector('#watch')
+const episodes=document.querySelectorAll('.episodes a')
+episodes.forEach(a=>a.onclick=e=>{
+ if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return
+ e.preventDefault()
+ if(a.getAttribute('aria-current')!=='true'){
+  episodes.forEach(item=>item.setAttribute('aria-current',item===a))
+  player.title=a.querySelector('small').textContent+' — '+a.querySelector('span').lastChild.textContent
+  player.src='https://www.youtube-nocookie.com/embed/'+a.pathname.slice(1)+'?rel=0'
+  watch.href=a.href
+  watch.textContent='Watch '+a.querySelector('small').textContent+' on YouTube ↗'
+ }
+ if(innerWidth<=860)player.scrollIntoView({block:'center'})
+})
 const canvas=document.querySelector('canvas'),c=canvas.getContext('2d')
 function draw(){
  const w=canvas.clientWidth,h=canvas.clientHeight,d=Math.min(2,devicePixelRatio)
