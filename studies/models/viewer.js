@@ -26,7 +26,13 @@ function film(i){
  }
 }
 $('prev').onclick=()=>film(current-1);$('next').onclick=()=>film(current+1)
-const bytes=str=>Uint8Array.from(atob(str),c=>c.charCodeAt(0))
+function decodeStr(encoded){
+ if(Uint8Array.fromBase64)return Uint8Array.fromBase64(encoded)
+ const raw=atob(encoded),out=new Uint8Array(raw.length)
+ for(let i=0;i<raw.length;i++)out[i]=raw.charCodeAt(i)
+ return out
+}
+const bytes=str=>decodeStr(str)
 function reset(){
  yaw=entry?.[5]??.52;pitch=data.poses?-.32:-.06;zoom=1;draw()
 }

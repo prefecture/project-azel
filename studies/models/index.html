@@ -28,7 +28,44 @@
 <meta name="twitter:image" content="https://saga.prefect.ltd/project-azel.jpg">
 <meta name="twitter:image:alt" content="Edge rides the dragon through the canyon beside the Project Azel title and PREFECT logo.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Project Azel", "url": "https://saga.prefect.ltd/", "description": "Follow Ure Prefect’s independent effort to bring Panzer Dragoon Saga from Sega Saturn to Dreamcast. Compare gameplay, explore the roadmap and watch the series.", "image": "https://saga.prefect.ltd/project-azel.jpg", "inLanguage": "en", "creator": {"@type": "Person", "name": "Ure Prefect", "url": "https://prefect.ltd/"}}</script>
-<script>if(location.pathname.length>1&&location.pathname.endsWith('/'))history.replaceState(null,'',location.pathname.slice(0,-1)+location.search+location.hash)</script><link rel="stylesheet" href="atlas.css"></head><body>
+<script>if(location.pathname.length>1&&location.pathname.endsWith('/'))history.replaceState(null,'',location.pathname.slice(0,-1)+location.search+location.hash)</script><link rel="preload" as="font" type="font/woff2" crossorigin href="/SagaText-Regular.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/SagaScreenClean-Regular.woff2">
+<script>
+if(!new URLSearchParams(location.search).has('model')){
+ const hint=document.createElement('link')
+ hint.rel='preload';hint.as='image';hint.href='07-0555.png';hint.fetchPriority='high'
+ document.head.append(hint)
+}
+</script>
+<style id="atlas">
+@font-face{font-display:swap;font-family:Saga;src:url(/SagaScreenClean-Regular.woff2)}
+@font-face{font-display:swap;font-family:Body;src:url(/SagaText-Regular.woff2)}
+@font-face{font-display:swap;font-family:Small;src:url(/SagaCompact-Regular.woff2)}
+*{box-sizing:border-box}body{--gold:#efcb85;--line:#343140;--ink:#0b0a12;--quiet:#bab6c2;background:var(--ink);color:#fff4da;font:22px/1.35 Body,sans-serif;-webkit-font-smoothing:antialiased;margin:0 auto;padding:0 4%;max-width:1560px}header,nav,.row,.foot,.tools,.pair,#picks{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,nav,.foot,.row{justify-content:space-between}header{padding:24px 0;border-bottom:1px solid var(--line);gap:20px}header span{margin-right:auto;font:24px Saga;color:var(--gold)}nav{padding:18px 0}
+small{color:var(--gold);font:14px/1.6 Small,monospace;text-transform:uppercase;letter-spacing:.04em}header small{color:#92d9c7}
+button,select,input{font:19px/1.2 Body,sans-serif;border:1px solid var(--line);background:#12111bef;color:inherit;border-radius:4px;padding:8px 14px;cursor:pointer;max-width:100%}
+button:hover,button:focus-visible,select:focus-visible{border-color:var(--gold);color:var(--gold)}
+button[aria-pressed=true]{color:var(--ink);background:var(--gold)}
+section{display:grid;grid-template-columns:1.55fr 1fr;gap:3.4%;align-items:center}
+.stage{background:radial-gradient(ellipse at 54% 48%,#333044,#171521 64%,#101019);position:relative;border:1px solid var(--line);overflow:hidden;border-radius:6px}
+.stage:before{content:"";position:absolute;inset:0;opacity:.1;background:radial-gradient(#ada9bd 1px,transparent 1px) 0 0/20px 20px;pointer-events:none}
+canvas{position:relative;display:block;width:100%;cursor:grab;touch-action:none}canvas:active{cursor:grabbing}
+.head{position:absolute;top:18px;left:24px;z-index:1;pointer-events:none;text-shadow:0 2px 5px #090911}
+h1,h2{margin:0;font:400 38px/1.2 Saga}h2{font-size:23px;flex:1}aside{min-width:0}aside select{max-width:55%}
+#still{display:block;width:100%;aspect-ratio:1.92;object-fit:contain;background:black;margin:14px 0}
+#strip{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:14px 0}
+#strip button{padding:0;overflow:hidden}#strip img{width:100%;display:block}#strip [aria-pressed=true]{border-color:var(--gold);outline:1px solid var(--gold)}
+.tools{position:relative;justify-content:center;padding:0 10px 16px;gap:6px}#film,#counts,p{color:var(--quiet);font-size:20px}p{margin:12px 0}#film{font-size:18px;margin-top:5px}#note{min-height:2.7em}#source{overflow-wrap:anywhere}
+.foot{padding:20px 0;border-block:1px solid var(--line);margin-top:22px}
+details{padding:18px 0 40px;color:var(--quiet)}summary{cursor:pointer}details p{max-width:78ch}
+#library:not([hidden]){display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:12px;margin-bottom:18px}label{color:var(--gold);font-size:18px;min-width:0}label>*{display:block;width:100%;margin-top:4px;color:white}#indexnote{grid-column:1/-1;margin:0;font-size:18px}
+@media(max-width:880px){section{display:block}.stage{margin-bottom:24px}#library:not([hidden]){grid-template-columns:1fr}header{gap:12px}header img{width:94px}header small{font-size:11px}nav,#picks,.pair{gap:6px}button{padding:7px 10px;font-size:18px}.head{top:8px;left:14px}.head small{font-size:12px}h1{font-size:26px}}
+
+a{color:var(--gold);text-decoration:none}header img{display:block}
+.foot span{font-size:18px;color:var(--quiet)}
+@media(max-width:600px){header span{display:none}.head{position:static;padding:10px 14px 0;display:flex;align-items:center;gap:14px}#picks button{font-size:16px;padding:7px}#picks{gap:4px}.tools button{font-size:16px;padding:7px}}
+
+</style><script defer src="/analytics.js"></script></head><body>
 <header><a href="/"><img src="/prefect.svg" width="125" alt="Project Azel home"></a><span>Project Azel</span><a href="/studies">← Studies</a></header>
 <main><nav aria-label="Character studies"><div id="picks"></div></nav>
 <section>
@@ -37,7 +74,7 @@
 <div class="tools"><button id="motion">Pause</button><button id="wire" aria-pressed="false">Wireframe</button><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="reset">Reset</button></div></div>
 <aside>
 <div class="row"><small>Film reference</small></div>
-<img id="still" alt="">
+<img id="still" fetchpriority="high" alt="">
 <div class="row"><h2 id="chapter"></h2><div class="pair"><button id="prev" aria-label="Previous still">←</button><button id="next" aria-label="Next still">→</button></div></div>
 <div id="film"></div>
 <div id="strip"></div>
@@ -46,4 +83,4 @@
 </section>
 <div class="foot"><div><small id="source"></small><div id="counts" role="status"></div></div><span>Drag to rotate · Scroll to zoom</span></div>
 <details><summary>About the models</summary><p>These studies pair Sega Saturn game geometry with selected frames from the original films. We reconstructed the poses and lighting for this viewer. Wireframe traces the original polygon boundaries.</p></details>
-</main><script src="viewer.js"></script></body></html>
+</main><script src="viewer.js?v=2"></script></body></html>

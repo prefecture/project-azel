@@ -27,7 +27,7 @@
 <meta name="twitter:description" content="See what runs on Dreamcast, what is being tested and what remains in the four-disc Panzer Dragoon Saga project.">
 <meta name="twitter:image" content="https://saga.prefect.ltd/project-azel.jpg">
 <meta name="twitter:image:alt" content="Edge rides the dragon through the canyon beside the Project Azel title and PREFECT logo.">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Project Azel", "url": "https://saga.prefect.ltd/", "description": "Follow Ure Prefect’s independent effort to bring Panzer Dragoon Saga from Sega Saturn to Dreamcast. Compare gameplay, explore the roadmap and watch the series.", "image": "https://saga.prefect.ltd/project-azel.jpg", "inLanguage": "en", "creator": {"@type": "Person", "name": "Ure Prefect", "url": "https://prefect.ltd/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Project Azel", "url": "https://saga.prefect.ltd/", "description": "Follow Ure Prefect’s independent effort to bring Panzer Dragoon Saga from Sega Saturn to Dreamcast. Compare gameplay, explore the roadmap and watch the series.", "image": "https://saga.prefect.ltd/project-azel.jpg", "inLanguage": "en", "creator": {"@type": "Person", "name": "Ure Prefect", "url": "https://prefect.ltd/"}, "hasPart": {"@type": "CreativeWorkSeries", "name": "Project Azel", "url": "https://saga.prefect.ltd/films", "hasPart": [{"@type": "Episode", "name": "Full Circle", "episodeNumber": 6, "url": "https://youtu.be/vX9jJUsSTDo"}, {"@type": "Episode", "name": "The Art of Battle", "episodeNumber": 5, "url": "https://youtu.be/Sn9esZf8gVk"}, {"@type": "Episode", "name": "First Gameplay", "episodeNumber": 4, "url": "https://youtu.be/wac80DcGq3g"}, {"@type": "Episode", "name": "A Lost Saga", "episodeNumber": 3, "url": "https://youtu.be/Ycm3gq_oE1c"}, {"@type": "Episode", "name": "Can 30 FPS Keep the Saturn Look?", "episodeNumber": 2, "url": "https://youtu.be/1QSngPl_j9s"}, {"@type": "Episode", "name": "Rebuilding Saga for Dreamcast", "episodeNumber": 1, "url": "https://youtu.be/8bEThqh1hQQ"}]}}</script>
 <link rel="preload" href="SagaScreenClean-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="SagaText-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="SagaCompact-Regular.woff2" as="font" type="font/woff2" crossorigin>
@@ -54,10 +54,15 @@ footer{padding:32px 0 55px;color:var(--muted);flex-wrap:wrap}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .screening{display:grid;grid-template-columns:minmax(0,2fr) minmax(285px,1fr);gap:24px;align-items:start}
+#player{display:block;position:relative;aspect-ratio:16/9;background:#000}
+#player img{display:block;width:100%;height:auto}
+#player:after{content:"";position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);border-left:24px solid var(--gold);border-block:15px solid transparent;filter:drop-shadow(0 2px 5px #000)}
+#player:before{content:"";position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:#0c0c14e6;border:1px solid var(--gold);border-radius:50%;width:72px;height:72px}
+#player:hover:before,#player:focus-visible:before{background:#000;border-color:var(--ivory)}
 iframe{display:block;width:100%;aspect-ratio:16/9;border:none;background:#000}
 .episodes{display:grid;gap:6px}.episodes a{display:flex;gap:14px;align-items:center;color:var(--ivory);padding:9px;border:1px solid transparent;text-decoration:none;line-height:1.28}
 .episodes a[aria-current=true],.episodes a:hover{border-color:var(--gold);background:#231f24}
-.episodes img{width:30%;aspect-ratio:16/9;object-fit:cover}.episodes small{display:block;margin-bottom:3px}
+.episodes img{width:30%;height:auto;aspect-ratio:16/9;object-fit:cover}.episodes small{display:block;margin-bottom:3px}
 .media-links{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:12px}.media-links a:first-child{color:var(--gold)}.watchlink{margin-left:16px}
 @media(max-width:860px){.screening{grid-template-columns:1fr}.episodes img{max-width:120px}.watchlink{display:inline-block;margin:14px 0 0 14px}}
 @media(max-width:480px){.watchlink{display:block;margin-left:0}}
@@ -97,7 +102,60 @@ iframe{display:block;width:100%;aspect-ratio:16/9;border:none;background:#000}
 #fly + .controls{visibility:hidden;opacity:0}
 #fly.discovered + .controls{visibility:visible;opacity:1}
 @media(prefers-reduced-motion:no-preference){#fly + .controls{transition:opacity .22s ease}}
-</style><link rel="stylesheet" href="typography.css"></head><body>
+</style><style id="typography">
+@font-face{font-family:"Saga Text";src:url(SagaText-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Saga Compact";src:url(SagaCompact-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Saga HUD";src:url(SagaHUDDigits-Regular.woff2) format("woff2");font-display:swap;unicode-range:U+0030-0039}
+
+:root{--reading:"Saga Text",system-ui,sans-serif;--label:"Saga Compact",monospace}
+body{
+ font:400 22px/1.4 var(--reading);
+ font-synthesis:none;
+ text-rendering:optimizeLegibility;
+ -webkit-font-smoothing:antialiased;
+ -moz-osx-font-smoothing:grayscale;
+ -webkit-text-size-adjust:100%;
+}
+p,dd,summary strong{text-wrap:pretty}
+p{max-width:60ch;color:#ccc9ce}
+nav,footer,.marquee .download,.btn,button{font:400 20px/1.3 var(--reading)}
+summary,summary strong{font:400 23px/1.25 var(--reading)}
+small,.tag,dt,.controls small{font:400 14px/1.6 var(--label);letter-spacing:.02em}
+.intro p{font-size:23px;line-height:1.35}
+.controls button,.zoom output{font:400 18px/1.25 var(--reading)}
+.controls small{font-size:13px}
+.zoom output,.stat{font-family:"Saga HUD",var(--reading);letter-spacing:.04em}
+.zoom output{min-width:52px}
+.episodes a{font-size:20px}
+.episodes small{font-size:13px}
+#type{align-items:start}
+#type .btn{margin:0 0 12px}
+#type label{display:block}
+#type select{display:block;width:100%;margin:8px 0 12px;padding:10px 12px;background:var(--ink);color:var(--ivory);border:1px solid var(--line);font:400 22px/1.4 var(--reading)}
+#type .sample{margin-bottom:12px}
+.sample[data-face="text"]{font:400 30px/1.4 var(--reading)}
+.sample[data-face="compact"]{font:400 24px/1.75 var(--label)}
+#type a[download]:not(.btn){color:var(--gold)}
+#type :focus-visible{outline:2px solid var(--sea);outline-offset:4px}
+@media(max-width:1050px){.intro p{font-size:22px}.watchlink{margin:12px 0 0;display:block}}
+@media(max-width:740px){
+ nav{font-size:18px}footer{font-size:18px}
+ .tag{font-size:13px;min-width:84px}
+ summary,summary strong{font-size:21px}
+ .buttons button{font-size:18px}
+ .controls small{flex-basis:100%;text-align:center}
+ .feature{row-gap:24px}
+}
+@media(max-width:380px){
+ header{width:94%}nav{font-size:16px;gap:7px}
+ .buttons{gap:4px}.buttons button{padding-inline:8px}
+ .episodes a{font-size:18px}.tag{min-width:75px;font-size:12px}
+}
+@media(max-width:480px){
+ .intro small,section>small,.feature small,.marquee small{font-size:13px;letter-spacing:0}
+}
+
+</style><script defer src="/analytics.js"></script></head><body>
 <header><a href="/" aria-label="Project Azel home"><img src="prefect.svg" alt="Prefect"></a><nav><a href="/roadmap">Roadmap</a><a href="/studies">Studies</a><a href="/movie">Movie</a><a href="/films">Films</a></nav></header>
 <div class="hero"><canvas id="sky" aria-hidden="true"></canvas><div class="intro"><div>
 <small>A Lost Saga / Saturn to Dreamcast</small>
@@ -137,7 +195,7 @@ iframe{display:block;width:100%;aspect-ratio:16/9;border:none;background:#000}
 <article><small>02 &nbsp; The bridge · frame 1470</small><h3>A distant ridge</h3><p>Behind the stairs, pale rock breaks against the clouds. Can we keep that uneven outline visible during a turn without washing out the dark canyon below?</p></article>
 <article><small>03 &nbsp; The shaft · frame 1020</small><h3>The waterline</h3><p>White reflections break across green water in a stone chamber. The flight route shows no clear floor beneath the dragon. We’ll keep water where the reference supports it.</p></article></div></section>
 <section id="movie" class="marquee">
-<a href="A-Lost-Saga.jpg" aria-label="Open the full-size A Lost Saga poster"><img loading="lazy" width="2400" height="3600" style="height:auto" src="A-Lost-Saga.jpg" alt="A Lost Saga theatrical poster with Edge and his dragon against a sunset"></a>
+<a href="A-Lost-Saga.jpg" aria-label="Open the full-size A Lost Saga poster"><img loading="lazy" width="2400" height="3600" style="height:auto" src="movie-480.webp" srcset="movie-480.webp 480w, movie-960.webp 960w" sizes="(max-width:680px) 280px, min(26vw,323px)" alt="A Lost Saga theatrical poster with Edge and his dragon against a sunset"></a>
 <div><small>Now showing / Episode 3</small>
 <h2>A Lost Saga</h2>
 <small>4K &nbsp; · &nbsp; 1 hr 34 min &nbsp; · &nbsp; On demand</small>
@@ -147,17 +205,17 @@ iframe{display:block;width:100%;aspect-ratio:16/9;border:none;background:#000}
 <p>JPG · 2400 × 3600 · 1.9 MB</p></div></section>
 <section id="films"><small>Episodes 1–6</small><h2>Screening room</h2>
 <div class="screening"><div>
-<iframe id="player" loading="lazy" title="Episode 6 — Full Circle" src="https://www.youtube-nocookie.com/embed/vX9jJUsSTDo?rel=0" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen"></iframe>
+<a id="player" href="https://youtu.be/vX9jJUsSTDo" aria-label="Play Episode 6 — Full Circle"><img loading="lazy" width="960" height="540" src="episode6-960.webp" srcset="episode6-480.webp 480w, episode6-960.webp 960w" sizes="(max-width:860px) 90vw, min(60vw,731px)" alt=""></a>
 <div class="media-links">
 <a id="watch" href="https://youtu.be/vX9jJUsSTDo">Watch Episode 6 on YouTube ↗</a>
 <a id="episode-short" href="https://www.youtube.com/shorts/ZPsXkSWo4gk">Watch the Short · 26s ↗</a>
 </div></div>
-<div class="episodes"><a href="https://youtu.be/vX9jJUsSTDo" aria-current="true"><img loading="lazy" src="https://i.ytimg.com/vi/vX9jJUsSTDo/mqdefault.jpg" alt=""><span><small>Episode 6</small>Full Circle</span></a>
-<a href="https://youtu.be/Sn9esZf8gVk" aria-current="false"><img loading="lazy" src="https://i.ytimg.com/vi/Sn9esZf8gVk/mqdefault.jpg" alt=""><span><small>Episode 5</small>The Art of Battle</span></a>
-<a href="https://youtu.be/wac80DcGq3g" aria-current="false"><img loading="lazy" src="https://i.ytimg.com/vi/wac80DcGq3g/mqdefault.jpg" alt=""><span><small>Episode 4</small>First Gameplay</span></a>
-<a href="https://youtu.be/Ycm3gq_oE1c" aria-current="false"><img loading="lazy" src="https://i.ytimg.com/vi/Ycm3gq_oE1c/mqdefault.jpg" alt=""><span><small>Episode 3</small>A Lost Saga</span></a>
-<a href="https://youtu.be/1QSngPl_j9s" aria-current="false"><img loading="lazy" src="https://i.ytimg.com/vi/1QSngPl_j9s/mqdefault.jpg" alt=""><span><small>Episode 2</small>Can 30 FPS Keep the Saturn Look?</span></a>
-<a href="https://youtu.be/8bEThqh1hQQ" aria-current="false"><img loading="lazy" src="https://i.ytimg.com/vi/8bEThqh1hQQ/mqdefault.jpg" alt=""><span><small>Episode 1</small>Rebuilding Saga for Dreamcast</span></a>
+<div class="episodes"><a href="https://youtu.be/vX9jJUsSTDo" aria-current="true"><img width="320" height="180" loading="lazy" src="https://i.ytimg.com/vi/vX9jJUsSTDo/mqdefault.jpg" alt=""><span><small>Episode 6</small>Full Circle</span></a>
+<a href="https://youtu.be/Sn9esZf8gVk" aria-current="false"><img width="320" height="180" loading="lazy" src="https://i.ytimg.com/vi/Sn9esZf8gVk/mqdefault.jpg" alt=""><span><small>Episode 5</small>The Art of Battle</span></a>
+<a href="https://youtu.be/wac80DcGq3g" aria-current="false"><img width="320" height="180" loading="lazy" src="https://i.ytimg.com/vi/wac80DcGq3g/mqdefault.jpg" alt=""><span><small>Episode 4</small>First Gameplay</span></a>
+<a href="https://youtu.be/Ycm3gq_oE1c" aria-current="false"><img width="320" height="180" loading="lazy" src="https://i.ytimg.com/vi/Ycm3gq_oE1c/mqdefault.jpg" alt=""><span><small>Episode 3</small>A Lost Saga</span></a>
+<a href="https://youtu.be/1QSngPl_j9s" aria-current="false"><img width="320" height="180" loading="lazy" src="https://i.ytimg.com/vi/1QSngPl_j9s/mqdefault.jpg" alt=""><span><small>Episode 2</small>Can 30 FPS Keep the Saturn Look?</span></a>
+<a href="https://youtu.be/8bEThqh1hQQ" aria-current="false"><img width="320" height="180" loading="lazy" src="https://i.ytimg.com/vi/8bEThqh1hQQ/mqdefault.jpg" alt=""><span><small>Episode 1</small>Rebuilding Saga for Dreamcast</span></a>
 </div></div></section>
 <section id="type" class="feature type"><div><small>From the archive / Typography</small>
 <h2>Project Azel fonts</h2>
@@ -187,17 +245,31 @@ window.addEventListener('pageshow',previewFace)
 </main>
 <footer><span>An independent preservation project by Ure Prefect · Unaffiliated with Sega.</span><a href="/type">Fonts</a><a href="https://prefect.ltd">prefect.ltd ↗</a></footer>
 <script>
-const player=document.querySelector('#player'),watch=document.querySelector('#watch')
+let player=document.querySelector('#player')
+const watch=document.querySelector('#watch')
 const episodeShort=document.querySelector('#episode-short')
 const shortFor=watch.href
 const episodes=document.querySelectorAll('.episodes a')
+player.onclick=e=>{
+ if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return
+ e.preventDefault()
+ episodes[0].click()
+ player.focus({preventScroll:true})
+}
 episodes.forEach(a=>a.onclick=e=>{
  if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return
  e.preventDefault()
- if(a.getAttribute('aria-current')!=='true'){
+ if(player.tagName==='A'){
+  const frame=document.createElement('iframe')
+  frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'
+  frame.referrerPolicy='strict-origin-when-cross-origin'
+  player.replaceWith(frame)
+  player=frame
+ }
+ if(!player.hasAttribute('src')||a.getAttribute('aria-current')!=='true'){
   episodes.forEach(item=>item.setAttribute('aria-current',item===a))
   player.title=a.querySelector('small').textContent+' — '+a.querySelector('span').lastChild.textContent
-  player.src='https://www.youtube-nocookie.com/embed/'+a.pathname.slice(1)+'?rel=0'
+  player.src='https://www.youtube-nocookie.com/embed/'+a.pathname.slice(1)+'?rel=0&autoplay=1'
   watch.href=a.href
   episodeShort.hidden=a.href!==shortFor
   watch.textContent='Watch '+a.querySelector('small').textContent+' on YouTube ↗'
@@ -245,4 +317,15 @@ document.querySelectorAll('.buttons button').forEach(b=>b.onclick=()=>{
  if(sections.has(name(location.pathname)))document.fonts.ready.then(()=>show(name(location.pathname),true))
 })()
 </script>
-<script src="flight.js"></script></body></html>
+<script id="flight-loader">
+(()=>{
+ const load=()=>{const js=document.createElement('script');js.src='/flight.js?v=2';document.head.append(js)}
+ if(location.pathname==='/'||!window.IntersectionObserver)load()
+ else document.fonts.ready.then(()=>{
+  const observer=new IntersectionObserver(entries=>{
+   if(entries.some(entry=>entry.isIntersecting)){observer.disconnect();load()}
+  },{rootMargin:'400px'})
+  observer.observe(document.querySelector('.hero'))
+ })
+})()
+</script></body></html>
