@@ -70,14 +70,14 @@ iframe{display:block;width:100%;aspect-ratio:16/9;border:none;background:#000}
 .type{grid-template-columns:1fr minmax(0,1fr)}
 @media(max-width:680px){.marquee,.type{grid-template-columns:1fr;gap:28px}.marquee img{max-width:280px;margin:auto}.marquee{text-align:center}.marquee .btn{display:block;margin-right:0}}
 @media(max-width:405px){header img{width:77px}nav{gap:8px;font-size:12px}}
-.hero .intro{width:min(1200px,92%);display:grid;grid-template-columns:45% 55%;align-items:center;padding:18px 0 36px}
+.hero .intro{width:min(1120px,90%);display:grid;grid-template-columns:45% 55%;align-items:center;padding:18px 0 36px}
 #fly{width:100%;display:block;cursor:grab;touch-action:none;filter:drop-shadow(0 10px 12px #05041177)}
 #fly:active{cursor:grabbing}
 .controls{display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap}
 .controls button,.controls small{background:#10111acc;color:#fff2d6;font-size:13px;padding:6px 12px}
 .controls small{font-size:11px;border-radius:20px}
 @media(max-width:1050px){h1{font-size:7vw}.intro p{font-size:16px}}
-@media(max-width:850px){.hero .intro{grid-template-columns:1fr;padding:32px 0 22px}.hero h1{font-size:min(14vw,76px);margin-top:5px}.intro p{margin:3px 0 14px}.controls small{font-size:10px}.controls{gap:4px}.controls button{padding:5px 9px}.hero #sky{opacity:.9}.hero .intro>div:first-child{padding-left:1%}#fly{max-height:365px;object-fit:contain}}
+@media(max-width:850px){.hero .intro{grid-template-columns:1fr;padding:32px 0 22px}.hero h1{font-size:min(14vw,76px);margin-top:5px}.intro p{margin:3px 0 14px}.controls small{font-size:10px}.controls{gap:4px}.controls button{padding:5px 9px}.hero #sky{opacity:.9}#fly{max-height:365px;object-fit:contain}}
 .hero{background:#10101a}
 .hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#080812f7,#0b0b18c9 34%,#09091326 64%),linear-gradient(0deg,#0b0b14d9,transparent 32%);pointer-events:none}
 .hero .intro{z-index:2}
@@ -124,7 +124,8 @@ iframe{display:block;width:100%;aspect-ratio:16/9;border:none;background:#000}
 <details data-status="Planned"><summary><span class="tag">Planned</span><strong>09 &nbsp; Four story films and a physical edition</strong></summary><p>One film per disc would connect the cinematics with gameplay and key battles. The physical design goal is a four-disc case with illustrated sleeves and printed discs. Media capacity, production and permissions remain open questions.</p></details>
 </section>
 <section id="studies"><small>Inside the visual archive / 50 films</small><h2>What the frames tell us</h2>
-<p>These are our interpretations of the footage. Each study pairs a detail you can see with a change we can test.</p>
+<p>Turn the original Saturn models beside the films. Look for the strap on Edge’s jacket, the pattern on Azel’s suit and the way the dragon folds its wings.</p>
+<p><a class="btn" href="/studies/models/">Explore the 3D studies →</a></p>
 <div class="grid">
 <article><small>01 &nbsp; The lift · frame 555</small><h3>Edge’s jacket</h3><p>In one standing pose, subdivision takes the visible body from 71 to 215 quads. The underlying skeleton stays the same. The test is whether the shoulder line reads more clearly in motion.</p></article>
 <article><small>02 &nbsp; The bridge · frame 1470</small><h3>A distant ridge</h3><p>Behind the stairs, pale rock breaks against the clouds. Can we keep that uneven outline visible during a turn without washing out the dark canyon below?</p></article>
@@ -219,6 +220,7 @@ document.querySelectorAll('.buttons button').forEach(b=>b.onclick=()=>{
  document.addEventListener('click',e=>{
   const a=e.target.closest('a[href]')
   if(!a||a.origin!==location.origin||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return
+  if(a.pathname==='/studies/models/')return
   const section=name(a.pathname)
   if(a.pathname!=='/'&&!sections.has(section))return
   e.preventDefault()
