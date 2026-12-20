@@ -286,6 +286,7 @@ function drag(left,top){
 }
 panel.onpointerdown=e=>{
  if(contacts.size>=2||e.button!==0)return
+ panel.classList.add('pointer-focus')
  panel.setPointerCapture(e.pointerId)
  contacts.set(e.pointerId,[e.clientX,e.clientY])
  if(contacts.size===2){pinch={gap:gap(),zoom:visibleZoom};hold=null;return}
@@ -313,13 +314,14 @@ function release(e){
 }
 panel.onpointerup=panel.onpointercancel=panel.onlostpointercapture=release
 panel.onkeydown=e=>{
+ panel.classList.remove('pointer-focus')
  if(!e.ctrlKey&&!e.metaKey&&['+','=','-','0'].includes(e.key)){
   e.preventDefault();magnify(e.key==='0'?1:visibleZoom+(e.key==='-'?-.15:.15));return
  }
  if(e.key.startsWith('Arrow')){e.preventDefault();keys.add(e.key)}}
 panel.onkeyup=e=>keys.delete(e.key)
 function clearInput(){keys.clear();contacts.clear();hold=pinch=null}
-panel.onblur=clearInput
+panel.onblur=()=>{panel.classList.remove('pointer-focus');clearInput()}
 addEventListener('blur',clearInput)
 document.addEventListener('visibilitychange',clearInput)
 const pause=document.querySelector('#pause')
