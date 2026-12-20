@@ -16,7 +16,7 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="A Lost Saga — The Panzer Dragoon Saga Movie">
 <meta property="og:description" content="Watch all 50 cinematics from the four Saturn discs in story order and download the A Lost Saga movie poster.">
-<meta property="og:url" content="https://saga.prefect.ltd/movie/">
+<meta property="og:url" content="https://saga.prefect.ltd/movie">
 <meta property="og:image" content="https://saga.prefect.ltd/project-azel.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -97,12 +97,12 @@ iframe{display:block;width:100%;aspect-ratio:16/9;border:none;background:#000}
 #fly.discovered + .controls{visibility:visible;opacity:1}
 @media(prefers-reduced-motion:no-preference){#fly + .controls{transition:opacity .22s ease}}
 </style><link rel="stylesheet" href="typography.css"></head><body>
-<header><a href="/" aria-label="Project Azel home"><img src="prefect.svg" alt="Prefect"></a><nav><a href="/roadmap/">Roadmap</a><a href="/studies/">Studies</a><a href="/movie/">Movie</a><a href="/films/">Films</a></nav></header>
+<header><a href="/" aria-label="Project Azel home"><img src="prefect.svg" alt="Prefect"></a><nav><a href="/roadmap">Roadmap</a><a href="/studies">Studies</a><a href="/movie">Movie</a><a href="/films">Films</a></nav></header>
 <div class="hero"><canvas id="sky" aria-hidden="true"></canvas><div class="intro"><div>
 <small>A Lost Saga / Saturn to Dreamcast</small>
 <h1>Project Azel</h1>
 <p>Can we bring Panzer Dragoon Saga to Dreamcast and keep the feel of the Saturn original?</p>
-<a class="btn" href="/current/">Inside Episode 6 ↓</a><a class="watchlink" href="/films/">Watch the series ↓</a></div>
+<a class="btn" href="/current">Inside Episode 6 ↓</a><a class="watchlink" href="/films">Watch the series ↓</a></div>
 <div><canvas id="fly" width="720" height="476" tabindex="0" aria-label="Edge and dragon. Drag or use arrow keys. Pull down to climb, push up to dive, left or right to bank. Pinch or use plus and minus to zoom."></canvas>
 <div class="controls"><small>Drag to bank · Pull down to climb</small><div class="zoom" role="group" aria-label="Zoom"><button id="out" aria-label="Zoom out">−</button><output id="percent" aria-label="Zoom level">100%</output><button id="in" aria-label="Zoom in">+</button></div><button id="mesh" aria-pressed="false">Wireframe</button><button id="pause">Pause</button><button id="reset">Reset</button></div></div></div></div>
 <main>
@@ -114,7 +114,7 @@ iframe{display:block;width:100%;aspect-ratio:16/9;border:none;background:#000}
 <div><dt>Next checkpoint</dt><dd>Verify both routes to the save point and test recovery when a save fails.</dd></div></dl></section>
 <section id="roadmap"><small>From first boot to four discs</small><div class="bar"><h2>Project roadmap</h2><div class="buttons" aria-label="Filter milestones"><button aria-pressed="true">All</button><button>Shown</button><button>Active</button><button>Planned</button></div></div>
 <details data-status="Shown"><summary><span class="tag">Shown</span><strong>01 &nbsp; Boot, title and opening movies</strong></summary><p>Episodes 1 and 2 follow the first Dreamcast boot through the title sequence and into the opening films. We compared aspect ratios, texture detail and 30 fps playback. <a href="https://youtu.be/8bEThqh1hQQ" data-episode="1">First boot</a> · <a href="https://youtu.be/1QSngPl_j9s" data-episode="2">30 fps comparison</a></p></details>
-<details data-status="Shown"><summary><span class="tag">Shown</span><strong>02 &nbsp; A Lost Saga and the visual archive</strong></summary><p>Episode 3 brings the films together. The project archive indexes 80,651 source frames from the four discs, so we can return to the same shot when testing a change. <a href="/studies/">Read the studies</a> · <a href="/movie/">See the film</a></p></details>
+<details data-status="Shown"><summary><span class="tag">Shown</span><strong>02 &nbsp; A Lost Saga and the visual archive</strong></summary><p>Episode 3 brings the films together. The project archive indexes 80,651 source frames from the four discs, so we can return to the same shot when testing a change. <a href="/studies">Read the studies</a> · <a href="/movie">See the film</a></p></details>
 <details data-status="Shown"><summary><span class="tag">Shown</span><strong>03 &nbsp; The ruins and first flight</strong></summary><p>Walk through the ruins, take the lift and fly above the excavation. Episode 4 slows down for a small detail that gives the place life, the split tips of the banners catching the wind. <a href="https://youtu.be/wac80DcGq3g" data-episode="4">Watch Episode 4</a></p></details>
 <details data-status="Shown"><summary><span class="tag">Shown</span><strong>04 &nbsp; Eight battle lessons</strong></summary><p>Episode 5 compares the Saturn 3D Control Pad and Dreamcast controller. Across 51 simulation runs, all 221 recorded enemy HP changes matched. The paired emulator runs still showed a roughly 33 ms delay entering laser commands. <a href="https://youtu.be/Sn9esZf8gVk" data-episode="5">Watch Episode 5</a></p></details>
 <details data-status="Active" open><summary><span class="tag">Active</span><strong>05 &nbsp; Save, return and refine the camera</strong></summary><p>Use the bridge as a landmark while the camera turns. Check that Edge keeps flying forward, then compare the saved position, facing and story flags after a cold boot. Real VMU testing is still ahead.</p></details>
@@ -125,7 +125,7 @@ iframe{display:block;width:100%;aspect-ratio:16/9;border:none;background:#000}
 </section>
 <section id="studies"><small>Inside the visual archive / 50 films</small><h2>What the frames tell us</h2>
 <p>Turn the original Saturn models beside the films. Look for the strap on Edge’s jacket, the pattern on Azel’s suit and the way the dragon folds its wings.</p>
-<p><a class="btn" href="/studies/models/">Explore the 3D studies →</a></p>
+<p><a class="btn" href="/studies/models">Explore the 3D studies →</a></p>
 <div class="grid">
 <article><small>01 &nbsp; The lift · frame 555</small><h3>Edge’s jacket</h3><p>In one standing pose, subdivision takes the visible body from 71 to 215 quads. The underlying skeleton stays the same. The test is whether the shoulder line reads more clearly in motion.</p></article>
 <article><small>02 &nbsp; The bridge · frame 1470</small><h3>A distant ridge</h3><p>Behind the stairs, pale rock breaks against the clouds. Can we keep that uneven outline visible during a turn without washing out the dark canyon below?</p></article>
@@ -175,7 +175,7 @@ facePicker.addEventListener('change',previewFace)
 window.addEventListener('pageshow',previewFace)
 </script>
 </main>
-<footer><span>An independent preservation project by Ure Prefect · Unaffiliated with Sega.</span><a href="/type/">Fonts</a><a href="https://prefect.ltd">prefect.ltd ↗</a></footer>
+<footer><span>An independent preservation project by Ure Prefect · Unaffiliated with Sega.</span><a href="/type">Fonts</a><a href="https://prefect.ltd">prefect.ltd ↗</a></footer>
 <script>
 const player=document.querySelector('#player'),watch=document.querySelector('#watch')
 const episodes=document.querySelectorAll('.episodes a')
@@ -214,13 +214,14 @@ document.querySelectorAll('.buttons button').forEach(b=>b.onclick=()=>{
   if(target)target.scrollIntoView({behavior:instant?'instant':'auto'})
   else window.scrollTo({top:0,behavior:'instant'})
  }
+ if(location.pathname.length>1&&location.pathname.endsWith('/'))history.replaceState(null,'',location.pathname.slice(0,-1)+location.search+location.hash)
  const legacy=location.hash.slice(1)
- if(sections.has(legacy))history.replaceState(null,'','/'+legacy+'/'+location.search)
+ if(sections.has(legacy))history.replaceState(null,'','/'+legacy+location.search)
  history.scrollRestoration='manual'
  document.addEventListener('click',e=>{
   const a=e.target.closest('a[href]')
   if(!a||a.origin!==location.origin||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return
-  if(a.pathname==='/studies/models/')return
+  if(a.pathname==='/studies/models')return
   const section=name(a.pathname)
   if(a.pathname!=='/'&&!sections.has(section))return
   e.preventDefault()
