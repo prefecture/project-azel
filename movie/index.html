@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="/"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project Azel — A Lost Saga · Ure Prefect</title>
+<meta name="description" content="Follow the independent effort to bring Panzer Dragoon Saga from Sega Saturn to Dreamcast. Episode comparisons, visual studies and the four-disc roadmap.">
+<link rel="preload" href="SagaScreenClean-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Saga;src:url(SagaScreenClean-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+:root{--ink:#0c0c14;--ivory:#faf3de;--gold:#eecb86;--muted:#bcbac4;--line:#343341;--sea:#86e3cf}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:22px}body{margin:0;background:var(--ink);color:var(--ivory);font:16px/1.6 system-ui,sans-serif}
+main,header,footer{width:min(1120px,90%);margin:auto}header,nav,footer,.bar,summary{display:flex;align-items:center;justify-content:space-between;gap:20px}
+header{height:86px}header img{width:140px;display:block}a{color:inherit;text-underline-offset:5px}nav a,summary,a.btn{text-decoration:none}a:hover,summary:hover{color:var(--gold)}
+nav,footer{font-size:14px}nav{gap:28px}.hero{position:relative;overflow:hidden;border-block:1px solid var(--line);background:linear-gradient(110deg,#10101c 30%,#21253c 70%,#644945)}
+#sky{position:absolute;height:100%;width:100%;inset:0}.intro{position:relative;padding:65px 0 86px;width:min(1120px,90%);margin:auto}
+small,.tag,dt{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+h1{margin:18px 0 0}h1{color:var(--gold);font:400 min(14vw,88px)/1.22 Saga,monospace;text-shadow:2px 2px #16131d}
+h2,h3{font-family:Saga,monospace;font-weight:400;line-height:1.16;margin:10px 0 18px}h2{font-size:clamp(32px,5vw,48px);text-wrap:balance}h3{font-size:32px}
+p{color:var(--muted);max-width:66ch;margin:8px 0 20px}.intro p{max-width:465px;margin:8px 0 32px;font-size:19px;color:var(--ivory);text-shadow:0 1px 5px #000}
+.btn{display:inline-block;padding:11px 19px;background:var(--gold);color:var(--ink);border-radius:3px;font-size:15px;font-weight:650}.btn:hover{color:black;background:var(--ivory)}
+section{padding:64px 0;border-bottom:1px solid var(--line)}.feature{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}
+dl{margin:0}dl div{padding:17px 0;border-bottom:1px solid var(--line)}dl div:first-child{padding-top:0}dl div:last-child{border:none}dd{margin:5px 0 0;color:#e2dfe3}dt{color:var(--sea)}
+.bar{flex-wrap:wrap;margin-bottom:20px}.buttons{display:flex;gap:6px;flex-wrap:wrap}button{cursor:pointer;border:1px solid var(--line);border-radius:30px;padding:8px 16px;color:var(--muted);background:none;font:inherit;font-size:14px}button[aria-pressed=true]{color:var(--ink);background:var(--gold)}
+details{border-top:1px solid var(--line)}summary{cursor:pointer;padding:20px 0;font-size:20px;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:'+';color:var(--gold)}details[open] summary:after{content:'−'}.tag{min-width:124px;color:var(--muted)}[data-status=Shown] .tag{color:var(--sea)}[data-status=Active] .tag{color:var(--gold)}summary strong{font-weight:500;flex:1}details p{margin:0 36px 24px 144px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:32px}article{border-top:2px solid #8d754e;padding-top:20px}article a,details a{color:var(--gold)}
+footer{padding:32px 0 55px;color:var(--muted);flex-wrap:wrap}
+@media(max-width:740px){.feature,.grid{grid-template-columns:1fr;gap:25px}nav{gap:10px;font-size:13px}header{gap:8px}header img{width:96px}header{height:72px}.intro{padding:46px 0 66px}.intro p{font-size:17px;max-width:90%}.hero{background:#161722}#sky{opacity:.45}summary{gap:8px;font-size:17px}.tag{font-size:10px;min-width:69px}details p{margin-left:0}section{padding:42px 0}.bar{gap:4px}button{padding:7px 11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.screening{display:grid;grid-template-columns:minmax(0,2fr) minmax(285px,1fr);gap:24px;align-items:start}
+iframe{display:block;width:100%;aspect-ratio:16/9;border:none;background:#000}
+.episodes{display:grid;gap:6px}.episodes a{display:flex;gap:14px;align-items:center;color:var(--ivory);padding:9px;border:1px solid transparent;text-decoration:none;line-height:1.28}
+.episodes a[aria-current=true],.episodes a:hover{border-color:var(--gold);background:#231f24}
+.episodes img{width:30%;aspect-ratio:16/9;object-fit:cover}.episodes small{display:block;margin-bottom:3px}
+#watch{display:inline-block;margin-top:12px;color:var(--gold)}.watchlink{margin-left:16px}
+@media(max-width:860px){.screening{grid-template-columns:1fr}.episodes img{max-width:120px}.watchlink{display:inline-block;margin:14px 0 0 14px}}
+@media(max-width:480px){.watchlink{display:block;margin-left:0}}
+
+.marquee{display:grid;grid-template-columns:minmax(200px,32%) 1fr;align-items:center;gap:8%;padding-inline:5%;background:radial-gradient(ellipse at 20% 60%,#6f422951,transparent 63%)}
+.marquee img{display:block;width:100%;box-shadow:0 14px 48px #000a;outline:1px solid #eecb8640}
+.marquee h2{font-size:clamp(44px,6vw,80px);color:var(--gold);margin:12px 0}
+.marquee .btn{margin:10px 20px 20px 0}.marquee .download{display:inline-block;font-size:14px}
+.sample{display:block;font:400 clamp(28px,4vw,48px)/1.4 Saga,monospace;overflow-wrap:anywhere;padding:18px;border:1px solid var(--line);background:#090910;color:var(--gold);width:100%;min-width:0}
+.type{grid-template-columns:1fr minmax(0,1fr)}
+@media(max-width:680px){.marquee,.type{grid-template-columns:1fr;gap:28px}.marquee img{max-width:280px;margin:auto}.marquee{text-align:center}.marquee .btn{display:block;margin-right:0}}
+@media(max-width:405px){header img{width:77px}nav{gap:8px;font-size:12px}}
+.hero .intro{width:min(1200px,92%);display:grid;grid-template-columns:45% 55%;align-items:center;padding:18px 0 36px}
+#fly{width:100%;display:block;cursor:grab;touch-action:none;filter:drop-shadow(0 10px 12px #05041177)}
+#fly:active{cursor:grabbing}
+.controls{display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap}
+.controls button,.controls small{background:#10111acc;color:#fff2d6;font-size:13px;padding:6px 12px}
+.controls small{font-size:11px;border-radius:20px}
+@media(max-width:1050px){h1{font-size:7vw}.intro p{font-size:16px}}
+@media(max-width:850px){.hero .intro{grid-template-columns:1fr;padding:32px 0 22px}.hero h1{font-size:min(14vw,76px);margin-top:5px}.intro p{margin:3px 0 14px}.controls small{font-size:10px}.controls{gap:4px}.controls button{padding:5px 9px}.hero #sky{opacity:.9}.hero .intro>div:first-child{padding-left:1%}#fly{max-height:365px;object-fit:contain}}
+.hero{background:#10101a}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#080812f7,#0b0b18c9 34%,#09091326 64%),linear-gradient(0deg,#0b0b14d9,transparent 32%);pointer-events:none}
+.hero .intro{z-index:2}
+@media(max-width:850px){.hero:before{background:linear-gradient(#0b0a14ed 4%,#10101a98 42%,#0c0c140d 65%,#0b0a14ba)}}
+#fly{user-select:none;-webkit-touch-callout:none}
+#fly:focus-visible{outline:1px dashed #eecb8666;outline-offset:-2px}
+.controls small{letter-spacing:.05em}
+@media(max-width:1050px){.controls small{flex-basis:100%;text-align:center;background:transparent}}
+.controls small{flex-basis:100%;text-align:center;background:none;text-shadow:0 1px 4px black}
+.zoom{display:flex;align-items:center;border:1px solid var(--line);border-radius:25px;background:#10111ad9}
+.zoom button{font-size:20px;line-height:1;border:none;min-width:36px;background:none}
+.zoom output{min-width:44px;text-align:center;font:13px ui-monospace,monospace;color:var(--gold)}
+.zoom button:disabled{opacity:.35;cursor:default}
+@media(pointer:coarse){.controls button{min-height:40px}}
+/* Reserve the row so the dragon stays under the pointer when controls appear. */
+#fly + .controls{visibility:hidden;opacity:0}
+#fly.discovered + .controls{visibility:visible;opacity:1}
+@media(prefers-reduced-motion:no-preference){#fly + .controls{transition:opacity .22s ease}}
+</style></head><body>
+<header><a href="https://prefect.ltd"><img src="prefect.svg" alt="Prefect"></a><nav><a href="/roadmap/">Roadmap</a><a href="/studies/">Studies</a><a href="/movie/">Movie</a><a href="/films/">Films</a></nav></header>
+<div class="hero"><canvas id="sky" aria-hidden="true"></canvas><div class="intro"><div>
+<small>A Lost Saga &nbsp; / &nbsp; Saturn to Dreamcast</small>
+<h1>Project Azel</h1>
+<p>Can we bring Panzer Dragoon Saga to Dreamcast and keep the feel of the Saturn original?</p>
+<a class="btn" href="/current/">Inside Episode 6 ↓</a><a class="watchlink" href="/films/">Watch the series ↓</a></div>
+<div><canvas id="fly" width="720" height="476" tabindex="0" aria-label="Edge and dragon. Drag or use arrow keys. Pull down to climb, push up to dive, left or right to bank. Pinch or use plus and minus to zoom."></canvas>
+<div class="controls"><small>Drag to bank · Pull down to climb</small><div class="zoom" role="group" aria-label="Zoom"><button id="out" aria-label="Zoom out">−</button><output id="percent" aria-label="Zoom level">100%</output><button id="in" aria-label="Zoom in">+</button></div><button id="mesh" aria-pressed="false">Wireframe</button><button id="pause">Pause</button><button id="reset">Reset</button></div></div></div></div>
+<main>
+<section class="feature" id="current"><div><small>In development &nbsp; / &nbsp; Disc 1</small>
+<h2>Finding Edge</h2><p>On the ruins lift, a strap crosses Edge’s jacket. Blue cuffs catch the light as he turns. Those few seconds give us a way to judge the character we see for hours in gameplay.</p>
+<p>Episode 6 follows that comparison into Enhanced mode, then asks a practical question. Can we switch off the Dreamcast, come back and pick up where we left off?</p></div>
+<dl><div><dt>Running in Flycast</dt><dd>640 × 480 gameplay, a VMU save and a return through Continue.</dd></div>
+<div><dt>Under review</dt><dd>Camera direction, foot contact, jacket contours and projected shadows.</dd></div>
+<div><dt>Next checkpoint</dt><dd>Verify both routes to the save point and test recovery when a save fails.</dd></div></dl></section>
+<section id="roadmap"><small>From first boot to four discs</small><div class="bar"><h2>Project roadmap</h2><div class="buttons" aria-label="Filter milestones"><button aria-pressed="true">All</button><button>Shown</button><button>Active</button><button>Planned</button></div></div>
+<details data-status="Shown"><summary><span class="tag">Shown</span><strong>01 &nbsp; Boot, title and opening movies</strong></summary><p>Episodes 1 and 2 follow the first Dreamcast boot through the title sequence and into the opening films. We compared aspect ratios, texture detail and 30 fps playback. <a href="https://youtu.be/8bEThqh1hQQ" data-episode="1">First boot</a> · <a href="https://youtu.be/1QSngPl_j9s" data-episode="2">30 fps comparison</a></p></details>
+<details data-status="Shown"><summary><span class="tag">Shown</span><strong>02 &nbsp; A Lost Saga and the visual archive</strong></summary><p>Episode 3 brings the films together. The project archive indexes 80,651 source frames from the four discs, so we can return to the same shot when testing a change. <a href="/studies/">Read the studies</a> · <a href="/movie/">See the film</a></p></details>
+<details data-status="Shown"><summary><span class="tag">Shown</span><strong>03 &nbsp; The ruins and first flight</strong></summary><p>Walk through the ruins, take the lift and fly above the excavation. Episode 4 slows down for a small detail that gives the place life, the split tips of the banners catching the wind. <a href="https://youtu.be/wac80DcGq3g" data-episode="4">Watch Episode 4</a></p></details>
+<details data-status="Shown"><summary><span class="tag">Shown</span><strong>04 &nbsp; Eight battle lessons</strong></summary><p>Episode 5 compares the Saturn 3D Control Pad and Dreamcast controller. Across 51 simulation runs, all 221 recorded enemy HP changes matched. The paired emulator runs still showed a roughly 33 ms delay entering laser commands. <a href="https://youtu.be/Sn9esZf8gVk" data-episode="5">Watch Episode 5</a></p></details>
+<details data-status="Active" open><summary><span class="tag">Active</span><strong>05 &nbsp; Save, return and refine the camera</strong></summary><p>Use the bridge as a landmark while the camera turns. Check that Edge keeps flying forward, then compare the saved position, facing and story flags after a cold boot. Real VMU testing is still ahead.</p></details>
+<details data-status="Active"><summary><span class="tag">Active</span><strong>06 &nbsp; Enhanced and Dream Mode</strong></summary><p>Enhanced uses the films to guide visual changes while preserving gameplay. Dream Mode explores ideas drawn from developer interviews. The first camera experiment keeps combat rules fixed while the view moves around the target.</p></details>
+<details data-status="Planned"><summary><span class="tag">Planned</span><strong>07 &nbsp; Finish Disc 1 and test on hardware</strong></summary><p>Connect the playable sections into an uninterrupted route. Test loading, frame timing, controller input, movies and VMU recovery on a physical Dreamcast using small CD-R builds.</p></details>
+<details data-status="Planned"><summary><span class="tag">Planned</span><strong>08 &nbsp; Discs 2–4 and a portable core</strong></summary><p>Carry saves through all three disc changes. Keep simulation code portable and test it independently of the Dreamcast renderer. The longer-term goal is a reproducible source release.</p></details>
+<details data-status="Planned"><summary><span class="tag">Planned</span><strong>09 &nbsp; Four story films and a physical edition</strong></summary><p>One film per disc would connect the cinematics with gameplay and key battles. The physical design goal is a four-disc case with illustrated sleeves and printed discs. Media capacity, production and permissions remain open questions.</p></details>
+</section>
+<section id="studies"><small>Inside the visual archive &nbsp; / &nbsp; 50 films</small><h2>What the frames tell us</h2>
+<p>These are our interpretations of the footage. Each study pairs a detail you can see with a change we can test.</p>
+<div class="grid">
+<article><small>01 &nbsp; The lift · frame 555</small><h3>Edge’s jacket</h3><p>In one standing pose, subdivision takes the visible body from 71 to 215 quads. The underlying skeleton stays the same. The test is whether the shoulder line reads more clearly in motion.</p></article>
+<article><small>02 &nbsp; The bridge · frame 1470</small><h3>A distant ridge</h3><p>Behind the stairs, pale rock breaks against the clouds. Can we keep that uneven outline visible during a turn without washing out the dark canyon below?</p></article>
+<article><small>03 &nbsp; The shaft · frame 1020</small><h3>The waterline</h3><p>White reflections break across green water in a stone chamber. The flight route shows no clear floor beneath the dragon. We’ll keep water where the reference supports it.</p></article></div></section>
+<section id="movie" class="marquee">
+<a href="A-Lost-Saga.jpg" aria-label="Open the full-size A Lost Saga poster"><img loading="lazy" width="2400" height="3600" style="height:auto" src="A-Lost-Saga.jpg" alt="A Lost Saga theatrical poster with Edge and his dragon against a sunset"></a>
+<div><small>Now showing &nbsp; / &nbsp; Episode 3</small>
+<h2>A Lost Saga</h2>
+<small>4K &nbsp; · &nbsp; 1 hr 34 min &nbsp; · &nbsp; On demand</small>
+<p>All 50 cinematics from the four Saturn discs, in story order. Follow Edge from the excavation to the Tower in one uninterrupted screening.</p>
+<a class="btn" href="https://youtu.be/Ycm3gq_oE1c" data-episode="3">Watch the film ▶</a>
+<a class="download" href="A-Lost-Saga.jpg" download>Download poster ↓</a>
+<p>JPG · 2400 × 3600 · 1.9 MB</p></div></section>
+<section id="films"><small>Episodes 1–5</small><h2>Screening room</h2>
+<div class="screening"><div>
+<iframe id="player" loading="lazy" title="Episode 5 — The Art of Battle" src="https://www.youtube-nocookie.com/embed/Sn9esZf8gVk?rel=0" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+<a id="watch" href="https://youtu.be/Sn9esZf8gVk">Watch Episode 5 on YouTube ↗</a></div>
+<div class="episodes"><a href="https://youtu.be/Sn9esZf8gVk" aria-current="true"><img loading="lazy" src="https://i.ytimg.com/vi/Sn9esZf8gVk/mqdefault.jpg" alt=""><span><small>Episode 5</small>The Art of Battle</span></a>
+<a href="https://youtu.be/wac80DcGq3g" aria-current="false"><img loading="lazy" src="https://i.ytimg.com/vi/wac80DcGq3g/mqdefault.jpg" alt=""><span><small>Episode 4</small>First Gameplay</span></a>
+<a href="https://youtu.be/Ycm3gq_oE1c" aria-current="false"><img loading="lazy" src="https://i.ytimg.com/vi/Ycm3gq_oE1c/mqdefault.jpg" alt=""><span><small>Episode 3</small>A Lost Saga</span></a>
+<a href="https://youtu.be/1QSngPl_j9s" aria-current="false"><img loading="lazy" src="https://i.ytimg.com/vi/1QSngPl_j9s/mqdefault.jpg" alt=""><span><small>Episode 2</small>Can 30 FPS Keep the Saturn Look?</span></a>
+<a href="https://youtu.be/8bEThqh1hQQ" aria-current="false"><img loading="lazy" src="https://i.ytimg.com/vi/8bEThqh1hQQ/mqdefault.jpg" alt=""><span><small>Episode 1</small>Rebuilding Saga for Dreamcast</span></a>
+</div></div></section>
+<section id="type" class="feature type"><div><small>From the archive &nbsp; / &nbsp; Typography</small><h2>Saga Screen Clean</h2>
+<p>The lettering in these headings comes from the Saturn menu. Try your own words in the sample.</p>
+<a href="SagaScreenClean-Regular.woff2" download>Download webfont ↓</a> &nbsp; <small>WOFF2 · 2.2 KB</small></div>
+<label><small>Type a message</small><input class="sample" value="Ure Prefect" maxlength="52" spellcheck="false"></label></section>
+</main>
+<footer><span>An independent preservation project by Ure Prefect · Unaffiliated with Sega.</span><a href="https://prefect.ltd">prefect.ltd ↗</a></footer>
+<script>
+const player=document.querySelector('#player'),watch=document.querySelector('#watch')
+const episodes=document.querySelectorAll('.episodes a')
+episodes.forEach(a=>a.onclick=e=>{
+ if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return
+ e.preventDefault()
+ if(a.getAttribute('aria-current')!=='true'){
+  episodes.forEach(item=>item.setAttribute('aria-current',item===a))
+  player.title=a.querySelector('small').textContent+' — '+a.querySelector('span').lastChild.textContent
+  player.src='https://www.youtube-nocookie.com/embed/'+a.pathname.slice(1)+'?rel=0'
+  watch.href=a.href
+  watch.textContent='Watch '+a.querySelector('small').textContent+' on YouTube ↗'
+ }
+ if(innerWidth<=860)player.scrollIntoView({block:'center'})
+})
+document.querySelectorAll('[data-episode]').forEach(link=>link.onclick=e=>{
+ if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return
+ const selected=Array.from(episodes).find(a=>a.href===link.href)
+ if(!selected)return
+ e.preventDefault()
+ selected.click()
+ player.scrollIntoView({block:'center'})
+})
+document.querySelectorAll('.buttons button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.buttons button').forEach(t=>t.setAttribute('aria-pressed',t===b))
+ document.querySelectorAll('details').forEach(t=>t.hidden=b.textContent!=='All'&&t.dataset.status!==b.textContent)
+})
+</script><script>
+(()=>{
+ const sections=new Set(['current','roadmap','studies','movie','films'])
+ const name=path=>path.split('/').filter(Boolean)[0]
+ function show(section,instant){
+  const target=document.getElementById(section)
+  if(target)target.scrollIntoView({behavior:instant?'instant':'auto'})
+  else window.scrollTo({top:0,behavior:'instant'})
+ }
+ const legacy=location.hash.slice(1)
+ if(sections.has(legacy))history.replaceState(null,'','/'+legacy+'/'+location.search)
+ history.scrollRestoration='manual'
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]')
+  if(!a||a.origin!==location.origin||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return
+  const section=name(a.pathname)
+  if(!sections.has(section))return
+  e.preventDefault()
+  if(location.pathname!==a.pathname)history.pushState(null,'',a.pathname)
+  show(section,false)
+ })
+ window.addEventListener('popstate',()=>show(name(location.pathname),true))
+ if(sections.has(name(location.pathname)))document.fonts.ready.then(()=>show(name(location.pathname),true))
+})()
+</script>
+<script src="flight.js"></script></body></html>
