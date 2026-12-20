@@ -58,7 +58,7 @@ iframe{display:block;width:100%;aspect-ratio:16/9;border:none;background:#000}
 .episodes{display:grid;gap:6px}.episodes a{display:flex;gap:14px;align-items:center;color:var(--ivory);padding:9px;border:1px solid transparent;text-decoration:none;line-height:1.28}
 .episodes a[aria-current=true],.episodes a:hover{border-color:var(--gold);background:#231f24}
 .episodes img{width:30%;aspect-ratio:16/9;object-fit:cover}.episodes small{display:block;margin-bottom:3px}
-#watch{display:inline-block;margin-top:12px;color:var(--gold)}.watchlink{margin-left:16px}
+.media-links{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:12px}.media-links a:first-child{color:var(--gold)}.watchlink{margin-left:16px}
 @media(max-width:860px){.screening{grid-template-columns:1fr}.episodes img{max-width:120px}.watchlink{display:inline-block;margin:14px 0 0 14px}}
 @media(max-width:480px){.watchlink{display:block;margin-left:0}}
 
@@ -110,7 +110,10 @@ iframe{display:block;width:100%;aspect-ratio:16/9;border:none;background:#000}
 <section class="feature" id="current"><div><small>Episode 6 / Disc 1</small>
 <h2>Full Circle</h2><p>Watch the bridge behind Edge. As the camera circles the flock, the bridge tells you whether the dragon kept flying forward or made a U-turn.</p>
 <p>Dragon designer Satoshi Sakai recalled an early 360° battle camera. Our first Dream Mode experiment takes the camera around the flock while targeting still follows the original four sectors.</p>
-<a href="https://youtu.be/vX9jJUsSTDo?t=139">See the camera correction at 02:19 ↗</a></div>
+<div class="media-links">
+<a href="https://www.youtube.com/shorts/ZPsXkSWo4gk">Watch the bridge Short · 26s ↗</a>
+<a href="https://youtu.be/vX9jJUsSTDo?t=139">See the fix at 02:19 ↗</a>
+</div></div>
 <dl><div><dt>Running in Flycast</dt><dd>At <span class="stat">640 × 480</span>, we reached the first Ancient Device and saved to a virtual VMU in two blocks.</dd></div>
 <div><dt>After a cold boot</dt><dd>Continue restored our position and heading. We could fly straight on.</dd></div>
 <div><dt>Next checkpoint</dt><dd>Identify the object on the flagged ledge on Saturn and test save recovery on real hardware.</dd></div></dl></section>
@@ -144,7 +147,10 @@ iframe{display:block;width:100%;aspect-ratio:16/9;border:none;background:#000}
 <section id="films"><small>Episodes 1–6</small><h2>Screening room</h2>
 <div class="screening"><div>
 <iframe id="player" loading="lazy" title="Episode 6 — Full Circle" src="https://www.youtube-nocookie.com/embed/vX9jJUsSTDo?rel=0" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen"></iframe>
-<a id="watch" href="https://youtu.be/vX9jJUsSTDo">Watch Episode 6 on YouTube ↗</a></div>
+<div class="media-links">
+<a id="watch" href="https://youtu.be/vX9jJUsSTDo">Watch Episode 6 on YouTube ↗</a>
+<a id="episode-short" href="https://www.youtube.com/shorts/ZPsXkSWo4gk">Watch the Short · 26s ↗</a>
+</div></div>
 <div class="episodes"><a href="https://youtu.be/vX9jJUsSTDo" aria-current="true"><img loading="lazy" src="https://i.ytimg.com/vi/vX9jJUsSTDo/mqdefault.jpg" alt=""><span><small>Episode 6</small>Full Circle</span></a>
 <a href="https://youtu.be/Sn9esZf8gVk" aria-current="false"><img loading="lazy" src="https://i.ytimg.com/vi/Sn9esZf8gVk/mqdefault.jpg" alt=""><span><small>Episode 5</small>The Art of Battle</span></a>
 <a href="https://youtu.be/wac80DcGq3g" aria-current="false"><img loading="lazy" src="https://i.ytimg.com/vi/wac80DcGq3g/mqdefault.jpg" alt=""><span><small>Episode 4</small>First Gameplay</span></a>
@@ -181,6 +187,8 @@ window.addEventListener('pageshow',previewFace)
 <footer><span>An independent preservation project by Ure Prefect · Unaffiliated with Sega.</span><a href="/type">Fonts</a><a href="https://prefect.ltd">prefect.ltd ↗</a></footer>
 <script>
 const player=document.querySelector('#player'),watch=document.querySelector('#watch')
+const episodeShort=document.querySelector('#episode-short')
+const shortFor=watch.href
 const episodes=document.querySelectorAll('.episodes a')
 episodes.forEach(a=>a.onclick=e=>{
  if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return
@@ -190,6 +198,7 @@ episodes.forEach(a=>a.onclick=e=>{
   player.title=a.querySelector('small').textContent+' — '+a.querySelector('span').lastChild.textContent
   player.src='https://www.youtube-nocookie.com/embed/'+a.pathname.slice(1)+'?rel=0'
   watch.href=a.href
+  episodeShort.hidden=a.href!==shortFor
   watch.textContent='Watch '+a.querySelector('small').textContent+' on YouTube ↗'
  }
  if(innerWidth<=860)player.scrollIntoView({block:'center'})
