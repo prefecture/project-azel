@@ -1,0 +1,51 @@
+@font-face{font-family:"Saga Text";src:url(SagaText-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Saga Compact";src:url(SagaCompact-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Saga HUD";src:url(SagaHUDDigits-Regular.woff2) format("woff2");font-display:swap;unicode-range:U+0030-0039}
+
+:root{--reading:"Saga Text",system-ui,sans-serif;--label:"Saga Compact",monospace}
+body{
+ font:400 22px/1.4 var(--reading);
+ font-synthesis:none;
+ text-rendering:optimizeLegibility;
+ -webkit-font-smoothing:antialiased;
+ -moz-osx-font-smoothing:grayscale;
+ -webkit-text-size-adjust:100%;
+}
+p,dd,summary strong{text-wrap:pretty}
+p{max-width:60ch;color:#ccc9ce}
+nav,footer,.marquee .download,.btn,button{font:400 20px/1.3 var(--reading)}
+summary,summary strong{font:400 23px/1.25 var(--reading)}
+small,.tag,dt,.controls small{font:400 14px/1.6 var(--label);letter-spacing:.02em}
+.intro p{font-size:23px;line-height:1.35}
+.controls button,.zoom output{font:400 18px/1.25 var(--reading)}
+.controls small{font-size:13px}
+.zoom output,.stat{font-family:"Saga HUD",var(--reading);letter-spacing:.04em}
+.zoom output{min-width:52px}
+.episodes a{font-size:20px}
+.episodes small{font-size:13px}
+#type{align-items:start}
+#type .btn{margin:0 0 12px}
+#type label{display:block}
+#type select{display:block;width:100%;margin:8px 0 12px;padding:10px 12px;background:var(--ink);color:var(--ivory);border:1px solid var(--line);font:400 22px/1.4 var(--reading)}
+#type .sample{margin-bottom:12px}
+.sample[data-face="text"]{font:400 30px/1.4 var(--reading)}
+.sample[data-face="compact"]{font:400 24px/1.75 var(--label)}
+#type a[download]:not(.btn){color:var(--gold)}
+#type :focus-visible{outline:2px solid var(--sea);outline-offset:4px}
+@media(max-width:1050px){.intro p{font-size:22px}.watchlink{margin:12px 0 0;display:block}}
+@media(max-width:740px){
+ nav{font-size:18px}footer{font-size:18px}
+ .tag{font-size:13px;min-width:84px}
+ summary,summary strong{font-size:21px}
+ .buttons button{font-size:18px}
+ .controls small{flex-basis:100%;text-align:center}
+ .feature{row-gap:24px}
+}
+@media(max-width:380px){
+ header{width:94%}nav{font-size:16px;gap:7px}
+ .buttons{gap:4px}.buttons button{padding-inline:8px}
+ .episodes a{font-size:18px}.tag{min-width:75px;font-size:12px}
+}
+@media(max-width:480px){
+ .intro small,section>small,.feature small,.marquee small{font-size:13px;letter-spacing:0}
+}

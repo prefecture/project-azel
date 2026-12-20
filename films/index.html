@@ -3,6 +3,8 @@
 <title>Project Azel — A Lost Saga · Ure Prefect</title>
 <meta name="description" content="Follow the independent effort to bring Panzer Dragoon Saga from Sega Saturn to Dreamcast. Episode comparisons, visual studies and the four-disc roadmap.">
 <link rel="preload" href="SagaScreenClean-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="SagaText-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="SagaCompact-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Saga;src:url(SagaScreenClean-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
 :root{--ink:#0c0c14;--ivory:#faf3de;--gold:#eecb86;--muted:#bcbac4;--line:#343341;--sea:#86e3cf}
@@ -68,20 +70,20 @@ iframe{display:block;width:100%;aspect-ratio:16/9;border:none;background:#000}
 #fly + .controls{visibility:hidden;opacity:0}
 #fly.discovered + .controls{visibility:visible;opacity:1}
 @media(prefers-reduced-motion:no-preference){#fly + .controls{transition:opacity .22s ease}}
-</style></head><body>
+</style><link rel="stylesheet" href="typography.css"></head><body>
 <header><a href="/" aria-label="Project Azel home"><img src="prefect.svg" alt="Prefect"></a><nav><a href="/roadmap/">Roadmap</a><a href="/studies/">Studies</a><a href="/movie/">Movie</a><a href="/films/">Films</a></nav></header>
 <div class="hero"><canvas id="sky" aria-hidden="true"></canvas><div class="intro"><div>
-<small>A Lost Saga &nbsp; / &nbsp; Saturn to Dreamcast</small>
+<small>A Lost Saga / Saturn to Dreamcast</small>
 <h1>Project Azel</h1>
 <p>Can we bring Panzer Dragoon Saga to Dreamcast and keep the feel of the Saturn original?</p>
 <a class="btn" href="/current/">Inside Episode 6 ↓</a><a class="watchlink" href="/films/">Watch the series ↓</a></div>
 <div><canvas id="fly" width="720" height="476" tabindex="0" aria-label="Edge and dragon. Drag or use arrow keys. Pull down to climb, push up to dive, left or right to bank. Pinch or use plus and minus to zoom."></canvas>
 <div class="controls"><small>Drag to bank · Pull down to climb</small><div class="zoom" role="group" aria-label="Zoom"><button id="out" aria-label="Zoom out">−</button><output id="percent" aria-label="Zoom level">100%</output><button id="in" aria-label="Zoom in">+</button></div><button id="mesh" aria-pressed="false">Wireframe</button><button id="pause">Pause</button><button id="reset">Reset</button></div></div></div></div>
 <main>
-<section class="feature" id="current"><div><small>In development &nbsp; / &nbsp; Disc 1</small>
+<section class="feature" id="current"><div><small>In development / Disc 1</small>
 <h2>Finding Edge</h2><p>On the ruins lift, a strap crosses Edge’s jacket. Blue cuffs catch the light as he turns. Those few seconds give us a way to judge the character we see for hours in gameplay.</p>
 <p>Episode 6 follows that comparison into Enhanced mode, then asks a practical question. Can we switch off the Dreamcast, come back and pick up where we left off?</p></div>
-<dl><div><dt>Running in Flycast</dt><dd>640 × 480 gameplay, a VMU save and a return through Continue.</dd></div>
+<dl><div><dt>Running in Flycast</dt><dd><span class="stat">640 × 480</span> gameplay, a VMU save and a return through Continue.</dd></div>
 <div><dt>Under review</dt><dd>Camera direction, foot contact, jacket contours and projected shadows.</dd></div>
 <div><dt>Next checkpoint</dt><dd>Verify both routes to the save point and test recovery when a save fails.</dd></div></dl></section>
 <section id="roadmap"><small>From first boot to four discs</small><div class="bar"><h2>Project roadmap</h2><div class="buttons" aria-label="Filter milestones"><button aria-pressed="true">All</button><button>Shown</button><button>Active</button><button>Planned</button></div></div>
@@ -95,7 +97,7 @@ iframe{display:block;width:100%;aspect-ratio:16/9;border:none;background:#000}
 <details data-status="Planned"><summary><span class="tag">Planned</span><strong>08 &nbsp; Discs 2–4 and a portable core</strong></summary><p>Carry saves through all three disc changes. Keep simulation code portable and test it independently of the Dreamcast renderer. The longer-term goal is a reproducible source release.</p></details>
 <details data-status="Planned"><summary><span class="tag">Planned</span><strong>09 &nbsp; Four story films and a physical edition</strong></summary><p>One film per disc would connect the cinematics with gameplay and key battles. The physical design goal is a four-disc case with illustrated sleeves and printed discs. Media capacity, production and permissions remain open questions.</p></details>
 </section>
-<section id="studies"><small>Inside the visual archive &nbsp; / &nbsp; 50 films</small><h2>What the frames tell us</h2>
+<section id="studies"><small>Inside the visual archive / 50 films</small><h2>What the frames tell us</h2>
 <p>These are our interpretations of the footage. Each study pairs a detail you can see with a change we can test.</p>
 <div class="grid">
 <article><small>01 &nbsp; The lift · frame 555</small><h3>Edge’s jacket</h3><p>In one standing pose, subdivision takes the visible body from 71 to 215 quads. The underlying skeleton stays the same. The test is whether the shoulder line reads more clearly in motion.</p></article>
@@ -103,7 +105,7 @@ iframe{display:block;width:100%;aspect-ratio:16/9;border:none;background:#000}
 <article><small>03 &nbsp; The shaft · frame 1020</small><h3>The waterline</h3><p>White reflections break across green water in a stone chamber. The flight route shows no clear floor beneath the dragon. We’ll keep water where the reference supports it.</p></article></div></section>
 <section id="movie" class="marquee">
 <a href="A-Lost-Saga.jpg" aria-label="Open the full-size A Lost Saga poster"><img loading="lazy" width="2400" height="3600" style="height:auto" src="A-Lost-Saga.jpg" alt="A Lost Saga theatrical poster with Edge and his dragon against a sunset"></a>
-<div><small>Now showing &nbsp; / &nbsp; Episode 3</small>
+<div><small>Now showing / Episode 3</small>
 <h2>A Lost Saga</h2>
 <small>4K &nbsp; · &nbsp; 1 hr 34 min &nbsp; · &nbsp; On demand</small>
 <p>All 50 cinematics from the four Saturn discs, in story order. Follow Edge from the excavation to the Tower in one uninterrupted screening.</p>
@@ -120,12 +122,33 @@ iframe{display:block;width:100%;aspect-ratio:16/9;border:none;background:#000}
 <a href="https://youtu.be/1QSngPl_j9s" aria-current="false"><img loading="lazy" src="https://i.ytimg.com/vi/1QSngPl_j9s/mqdefault.jpg" alt=""><span><small>Episode 2</small>Can 30 FPS Keep the Saturn Look?</span></a>
 <a href="https://youtu.be/8bEThqh1hQQ" aria-current="false"><img loading="lazy" src="https://i.ytimg.com/vi/8bEThqh1hQQ/mqdefault.jpg" alt=""><span><small>Episode 1</small>Rebuilding Saga for Dreamcast</span></a>
 </div></div></section>
-<section id="type" class="feature type"><div><small>From the archive &nbsp; / &nbsp; Typography</small><h2>Saga Screen Clean</h2>
-<p>The lettering in these headings comes from the Saturn menu. Try your own words in the sample.</p>
-<a href="SagaScreenClean-Regular.woff2" download>Download webfont ↓</a> &nbsp; <small>WOFF2 · 2.2 KB</small></div>
-<label><small>Type a message</small><input class="sample" value="Ure Prefect" maxlength="52" spellcheck="false"></label></section>
+<section id="type" class="feature type"><div><small>From the archive / Typography</small>
+<h2>Project Azel fonts</h2>
+<p>We took two alphabets from the Saturn disc and adjusted their spacing for the web. Try the lettering you see in our headings, paragraphs and labels.</p>
+<a class="btn" href="Project-Azel-Fonts.zip" download>Download all six fonts ↓</a>
+<p>Desktop TTF and web WOFF2 files, including the shaded lettering and both sets of digits.</p></div>
+<div><label><small>Choose a typeface</small>
+<select id="face">
+<option value="text" data-file="SagaText">Saga Text</option>
+<option value="compact" data-file="SagaCompact">Saga Compact</option>
+<option value="screen" data-file="SagaScreenClean">Saga Screen Clean</option>
+</select></label>
+<label><small>Type a message</small><input id="sample" class="sample" data-face="text" value="Ure Prefect" maxlength="100" spellcheck="false"></label>
+<a href="SagaText-Regular.woff2" id="font-download" download>Download Saga Text · WOFF2 ↓</a></div></section>
+<script>
+const facePicker=document.getElementById('face')
+function previewFace(){
+ const option=facePicker.selectedOptions[0]
+ document.getElementById('sample').dataset.face=option.value
+ const file=document.getElementById('font-download')
+ file.href=option.dataset.file+'-Regular.woff2'
+ file.textContent='Download '+option.textContent+' · WOFF2 ↓'
+}
+facePicker.addEventListener('change',previewFace)
+window.addEventListener('pageshow',previewFace)
+</script>
 </main>
-<footer><span>An independent preservation project by Ure Prefect · Unaffiliated with Sega.</span><a href="https://prefect.ltd">prefect.ltd ↗</a></footer>
+<footer><span>An independent preservation project by Ure Prefect · Unaffiliated with Sega.</span><a href="/type/">Fonts</a><a href="https://prefect.ltd">prefect.ltd ↗</a></footer>
 <script>
 const player=document.querySelector('#player'),watch=document.querySelector('#watch')
 const episodes=document.querySelectorAll('.episodes a')
@@ -155,7 +178,7 @@ document.querySelectorAll('.buttons button').forEach(b=>b.onclick=()=>{
 })
 </script><script>
 (()=>{
- const sections=new Set(['current','roadmap','studies','movie','films'])
+ const sections=new Set(['current','roadmap','studies','movie','films','type'])
  const name=path=>path.split('/').filter(Boolean)[0]
  function show(section,instant){
   const target=document.getElementById(section)
