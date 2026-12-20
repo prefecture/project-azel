@@ -1,7 +1,33 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><base href="/"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Project Azel — A Lost Saga · Ure Prefect</title>
-<meta name="description" content="Follow the independent effort to bring Panzer Dragoon Saga from Sega Saturn to Dreamcast. Episode comparisons, visual studies and the four-disc roadmap.">
+<title>Finding Edge — Project Azel Episode 6</title>
+<meta name="description" content="Compare Edge’s in-game model with the Saturn cinematics and follow the work on saving to a Dreamcast VMU and returning to flight.">
+<meta name="author" content="Ure Prefect">
+<meta name="theme-color" content="#0c0c14">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://saga.prefect.ltd/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Project Azel">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Finding Edge — Project Azel Episode 6">
+<meta property="og:description" content="Compare Edge’s in-game model with the Saturn cinematics and follow the work on saving to a Dreamcast VMU and returning to flight.">
+<meta property="og:url" content="https://saga.prefect.ltd/current/">
+<meta property="og:image" content="https://saga.prefect.ltd/project-azel.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Edge rides the dragon through the canyon beside the Project Azel title and PREFECT logo.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Finding Edge — Project Azel Episode 6">
+<meta name="twitter:description" content="Compare Edge’s in-game model with the Saturn cinematics and follow the work on saving to a Dreamcast VMU and returning to flight.">
+<meta name="twitter:image" content="https://saga.prefect.ltd/project-azel.jpg">
+<meta name="twitter:image:alt" content="Edge rides the dragon through the canyon beside the Project Azel title and PREFECT logo.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Project Azel", "url": "https://saga.prefect.ltd/", "description": "Follow Ure Prefect’s independent effort to bring Panzer Dragoon Saga from Sega Saturn to Dreamcast. Compare gameplay, explore the roadmap and watch the series.", "image": "https://saga.prefect.ltd/project-azel.jpg", "inLanguage": "en", "creator": {"@type": "Person", "name": "Ure Prefect", "url": "https://prefect.ltd/"}}</script>
 <link rel="preload" href="SagaScreenClean-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="SagaText-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="SagaCompact-Regular.woff2" as="font" type="font/woff2" crossorigin>
@@ -114,7 +140,7 @@ iframe{display:block;width:100%;aspect-ratio:16/9;border:none;background:#000}
 <p>JPG · 2400 × 3600 · 1.9 MB</p></div></section>
 <section id="films"><small>Episodes 1–5</small><h2>Screening room</h2>
 <div class="screening"><div>
-<iframe id="player" loading="lazy" title="Episode 5 — The Art of Battle" src="https://www.youtube-nocookie.com/embed/Sn9esZf8gVk?rel=0" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+<iframe id="player" loading="lazy" title="Episode 5 — The Art of Battle" src="https://www.youtube-nocookie.com/embed/Sn9esZf8gVk?rel=0" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen"></iframe>
 <a id="watch" href="https://youtu.be/Sn9esZf8gVk">Watch Episode 5 on YouTube ↗</a></div>
 <div class="episodes"><a href="https://youtu.be/Sn9esZf8gVk" aria-current="true"><img loading="lazy" src="https://i.ytimg.com/vi/Sn9esZf8gVk/mqdefault.jpg" alt=""><span><small>Episode 5</small>The Art of Battle</span></a>
 <a href="https://youtu.be/wac80DcGq3g" aria-current="false"><img loading="lazy" src="https://i.ytimg.com/vi/wac80DcGq3g/mqdefault.jpg" alt=""><span><small>Episode 4</small>First Gameplay</span></a>
@@ -178,9 +204,11 @@ document.querySelectorAll('.buttons button').forEach(b=>b.onclick=()=>{
 })
 </script><script>
 (()=>{
+ const pageTitles={"": "Project Azel — Panzer Dragoon Saga on Dreamcast", "current": "Finding Edge — Project Azel Episode 6", "roadmap": "Project Azel Roadmap — From First Boot to Four Discs", "studies": "Panzer Dragoon Saga Visual Studies — Project Azel", "movie": "A Lost Saga — The Panzer Dragoon Saga Movie", "films": "Project Azel Episodes — Saturn and Dreamcast Compared", "type": "Project Azel Fonts — Panzer Dragoon Saga Typography"}
  const sections=new Set(['current','roadmap','studies','movie','films','type'])
  const name=path=>path.split('/').filter(Boolean)[0]
  function show(section,instant){
+  document.title=pageTitles[section]||pageTitles['']
   const target=document.getElementById(section)
   if(target)target.scrollIntoView({behavior:instant?'instant':'auto'})
   else window.scrollTo({top:0,behavior:'instant'})
