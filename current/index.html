@@ -36,7 +36,7 @@
 :root{--ink:#0c0c14;--ivory:#faf3de;--gold:#eecb86;--muted:#bcbac4;--line:#343341;--sea:#86e3cf}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:22px}body{margin:0;background:var(--ink);color:var(--ivory);font:16px/1.6 system-ui,sans-serif}
 main,header,footer{width:min(1120px,90%);margin:auto}header,nav,footer,.bar,summary{display:flex;align-items:center;justify-content:space-between;gap:20px}
-header{height:86px}header img{width:140px;display:block}a{color:inherit;text-underline-offset:5px}nav a,summary,a.btn{text-decoration:none}a:hover,summary:hover{color:var(--gold)}
+header{height:86px}header img{width:140px;height:auto;display:block}a{color:inherit;text-underline-offset:5px}nav a,summary,a.btn{text-decoration:none}a:hover,summary:hover{color:var(--gold)}
 nav,footer{font-size:14px}nav{gap:28px}.hero{position:relative;overflow:hidden;border-block:1px solid var(--line);background:linear-gradient(110deg,#10101c 30%,#21253c 70%,#644945)}
 #sky{position:absolute;height:100%;width:100%;inset:0}.intro{position:relative;padding:65px 0 86px;width:min(1120px,90%);margin:auto}
 small,.tag,dt{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
@@ -156,7 +156,7 @@ small,.tag,dt,.controls small{font:400 14px/1.6 var(--label);letter-spacing:.02e
 }
 
 </style><script defer src="/analytics.js"></script></head><body>
-<header><a href="/" aria-label="Project Azel home"><img src="prefect.svg" alt="Prefect"></a><nav><a href="/roadmap">Roadmap</a><a href="/studies">Studies</a><a href="/movie">Movie</a><a href="/films">Films</a></nav></header>
+<header><a href="/" aria-label="Project Azel home"><img width="693" height="126" src="prefect.svg" alt="Prefect"></a><nav><a href="/roadmap">Roadmap</a><a href="/studies">Studies</a><a href="/movie">Movie</a><a href="/films">Films</a></nav></header>
 <div class="hero"><canvas id="sky" aria-hidden="true"></canvas><div class="intro"><div>
 <small>A Lost Saga / Saturn to Dreamcast</small>
 <h1>Project Azel</h1>
@@ -319,7 +319,7 @@ document.querySelectorAll('.buttons button').forEach(b=>b.onclick=()=>{
 </script>
 <script id="flight-loader">
 (()=>{
- const load=()=>{const js=document.createElement('script');js.src='/flight.js?v=2';document.head.append(js)}
+ const load=()=>{const js=document.createElement('script');js.src='/flight.js?v=3';document.head.append(js)}
  if(location.pathname==='/'||!window.IntersectionObserver)load()
  else document.fonts.ready.then(()=>{
   const observer=new IntersectionObserver(entries=>{
