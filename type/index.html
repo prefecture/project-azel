@@ -159,8 +159,8 @@ small,.tag,dt,.controls small{font:400 14px/1.6 var(--label);letter-spacing:.02e
  .intro small,section>small,.feature small,.marquee small{font-size:13px;letter-spacing:0}
 }
 
-</style><script defer src="/analytics.js"></script></head><body>
-<header><a href="/" aria-label="Project Azel home"><img width="693" height="126" src="prefect.svg" alt="Prefect"></a><nav><a href="/roadmap">Roadmap</a><a href="/studies">Studies</a><a href="/movie">Movie</a><a href="/films">Films</a></nav></header>
+</style><link rel="alternate" type="application/rss+xml" title="Project Azel" href="/feed.xml"><script defer src="/analytics.js?v=3"></script></head><body>
+<header><a href="/" aria-label="Project Azel home"><img width="693" height="126" src="prefect.svg" alt="Prefect"></a><nav><a href="/roadmap">Roadmap</a><a href="/studies">Studies</a><a href="/journal">Journal</a><a href="/films">Films</a></nav></header>
 <div class="hero"><canvas id="sky" aria-hidden="true"></canvas><div class="intro"><div>
 <small>A Lost Saga / Saturn to Dreamcast</small>
 <h1>Project Azel</h1>
@@ -173,7 +173,7 @@ small,.tag,dt,.controls small{font:400 14px/1.6 var(--label);letter-spacing:.02e
 <h2>Full Circle</h2><p>Watch the bridge behind Edge. As the camera circles the flock, the bridge tells you whether the dragon kept flying forward or made a U-turn.</p>
 <p>Dragon designer Satoshi Sakai recalled an early 360° battle camera. Our first Dream Mode experiment takes the camera around the flock while targeting still follows the original four sectors.</p>
 <div class="media-links">
-<a href="https://www.youtube.com/shorts/ZPsXkSWo4gk">Watch the bridge Short · 26s ↗</a>
+<a href="/episodes/6">Episode 6 chapters</a><a href="/compare">Compare frames</a><a href="https://www.youtube.com/shorts/ZPsXkSWo4gk">Watch the bridge Short · 26s ↗</a>
 <a href="https://youtu.be/vX9jJUsSTDo?t=139">See the fix at 02:19 ↗</a>
 </div></div>
 <dl><div><dt>Running in Flycast</dt><dd>At <span class="stat">640 × 480</span>, we reached the first Ancient Device and saved to a virtual VMU in two blocks.</dd></div>
@@ -193,7 +193,7 @@ small,.tag,dt,.controls small{font:400 14px/1.6 var(--label);letter-spacing:.02e
 </section>
 <section id="studies"><small>Inside the visual archive / 50 films</small><h2>What the frames tell us</h2>
 <p>Turn the original Saturn models beside the films. Look for the strap on Edge’s jacket, the pattern on Azel’s suit and the way the dragon folds its wings.</p>
-<p><a class="btn" href="/studies/models">Explore the 3D studies →</a></p>
+<p><a class="btn" href="/studies/models">Explore the 3D studies →</a> &nbsp; <a href="/compare">Compare frames</a></p>
 <div class="grid">
 <article><small>01 &nbsp; The lift · frame 555</small><h3>Edge’s jacket</h3><p>In one standing pose, subdivision takes the visible body from 71 to 215 quads. The underlying skeleton stays the same. The test is whether the shoulder line reads more clearly in motion.</p></article>
 <article><small>02 &nbsp; The bridge · frame 1470</small><h3>A distant ridge</h3><p>Behind the stairs, pale rock breaks against the clouds. Can we keep that uneven outline visible during a turn without washing out the dark canyon below?</p></article>
@@ -207,11 +207,11 @@ small,.tag,dt,.controls small{font:400 14px/1.6 var(--label);letter-spacing:.02e
 <a class="btn" href="https://youtu.be/Ycm3gq_oE1c" data-episode="3">Watch the film ▶</a>
 <a class="download" href="A-Lost-Saga.jpg" download>Download poster ↓</a>
 <p>JPG · 2400 × 3600 · 1.9 MB</p></div></section>
-<section id="films"><small>Episodes 1–6</small><h2>Screening room</h2>
+<section id="films"><small>Episodes 1–6</small><h2>Screening room</h2><p><a href="/episodes">All posters, chapters and port notes →</a> · <a href="/movie">Movie poster</a></p>
 <div class="screening"><div>
 <a id="player" href="https://youtu.be/vX9jJUsSTDo" aria-label="Play Episode 6 — Full Circle"><img loading="lazy" width="960" height="540" src="episode6-960.webp" srcset="episode6-480.webp 480w, episode6-960.webp 960w" sizes="(max-width:860px) 90vw, min(60vw,731px)" alt=""></a>
 <div class="media-links">
-<a id="watch" href="https://youtu.be/vX9jJUsSTDo">Watch Episode 6 on YouTube ↗</a>
+<a id="guide" href="/episodes/6">Episode 6 chapters</a><a id="watch" href="https://youtu.be/vX9jJUsSTDo">Watch Episode 6 on YouTube ↗</a>
 <a id="episode-short" href="https://www.youtube.com/shorts/ZPsXkSWo4gk">Watch the Short · 26s ↗</a>
 </div></div>
 <div class="episodes"><a href="https://youtu.be/vX9jJUsSTDo" aria-current="true"><img width="320" height="180" loading="lazy" src="https://i.ytimg.com/vi/vX9jJUsSTDo/mqdefault.jpg" alt=""><span><small>Episode 6</small>Full Circle</span></a>
@@ -247,7 +247,7 @@ facePicker.addEventListener('change',previewFace)
 window.addEventListener('pageshow',previewFace)
 </script>
 </main>
-<footer><span>An independent preservation project by Ure Prefect · Unaffiliated with Sega.</span><a href="/type">Fonts</a><a href="https://prefect.ltd">prefect.ltd ↗</a></footer>
+<footer><a href="/feed.xml">RSS</a><a href="/episodes">Episodes</a><span>An independent preservation project by Ure Prefect · Unaffiliated with Sega.</span><a href="/type">Fonts</a><a href="https://prefect.ltd">prefect.ltd ↗</a></footer>
 <script>
 let player=document.querySelector('#player')
 const watch=document.querySelector('#watch')
@@ -273,8 +273,18 @@ episodes.forEach(a=>a.onclick=e=>{
  if(!player.hasAttribute('src')||a.getAttribute('aria-current')!=='true'){
   episodes.forEach(item=>item.setAttribute('aria-current',item===a))
   player.title=a.querySelector('small').textContent+' — '+a.querySelector('span').lastChild.textContent
-  player.src='https://www.youtube-nocookie.com/embed/'+a.pathname.slice(1)+'?rel=0&autoplay=1'
+  if(player.hasAttribute('src')){
+   const fresh=player.cloneNode(false)
+   fresh.removeAttribute('src')
+   fresh.removeAttribute('id')
+   player.replaceWith(fresh)
+   player=fresh
+  }
+  player.src='https://www.youtube-nocookie.com/embed/'+a.pathname.slice(1)+'?rel=0&enablejsapi=1&origin=https%3A%2F%2Fsaga.prefect.ltd&autoplay=1'
   watch.href=a.href
+  const guide=document.querySelector('#guide')
+  guide.href='/episodes/'+a.querySelector('small').textContent.split(' ').pop()
+  guide.textContent=a.querySelector('small').textContent+' chapters'
   episodeShort.hidden=a.href!==shortFor
   watch.textContent='Watch '+a.querySelector('small').textContent+' on YouTube ↗'
  }
@@ -310,7 +320,7 @@ document.querySelectorAll('.buttons button').forEach(b=>b.onclick=()=>{
  document.addEventListener('click',e=>{
   const a=e.target.closest('a[href]')
   if(!a||a.origin!==location.origin||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return
-  if(a.pathname==='/studies/models')return
+  if(a.pathname.split('/').filter(Boolean).length>1)return
   const section=name(a.pathname)
   if(a.pathname!=='/'&&!sections.has(section))return
   e.preventDefault()

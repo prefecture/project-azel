@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Project Azel</title>
+    <link>https://saga.prefect.ltd/</link>
+    <description>Episodes, development notes and roadmap updates from Ure Prefect.</description>
+    <language>en</language>
+    <item>
+      <title>Episode 6 · Full Circle</title>
+      <link>https://saga.prefect.ltd/episodes/6</link>
+      <description>Follow the camera around the flock, test Dream Mode and load a two-block VMU save after a cold boot in Flycast.</description>
+      <guid isPermaLink="false">https://saga.prefect.ltd/episodes/6</guid>
+    </item>
+    <item>
+      <title>Episode 5 · The Art of Battle</title>
+      <link>https://saga.prefect.ltd/episodes/5</link>
+      <description>Compare eight battle lessons on the Saturn 3D Control Pad and Dreamcast controller, then follow the same ten inputs through a fight.</description>
+      <guid isPermaLink="false">https://saga.prefect.ltd/episodes/5</guid>
+    </item>
+    <item>
+      <title>Episode 4 · First Gameplay</title>
+      <link>https://saga.prefect.ltd/episodes/4</link>
+      <description>Walk through the ruins, take the lift and fly close enough to disturb the banners above the excavation.</description>
+      <guid isPermaLink="false">https://saga.prefect.ltd/episodes/4</guid>
+    </item>
+    <item>
+      <title>Episode 3 · A Lost Saga</title>
+      <link>https://saga.prefect.ltd/episodes/3</link>
+      <description>Watch all 50 cinematics from Panzer Dragoon Saga in story order, from Edge’s watch to the Tower.</description>
+      <guid isPermaLink="false">https://saga.prefect.ltd/episodes/3</guid>
+    </item>
+    <item>
+      <title>Episode 2 · Can 30 FPS Keep the Saturn Look?</title>
+      <link>https://saga.prefect.ltd/episodes/2</link>
+      <description>Compare the original opening movies with the 30 fps Dreamcast pass. Look at the grain in the shadows around Edge.</description>
+      <guid isPermaLink="false">https://saga.prefect.ltd/episodes/2</guid>
+    </item>
+    <item>
+      <title>Episode 1 · Rebuilding Saga for Dreamcast</title>
+      <link>https://saga.prefect.ltd/episodes/1</link>
+      <description>Follow the Dreamcast build from the console logo to the first steps in the ruins.</description>
+      <guid isPermaLink="false">https://saga.prefect.ltd/episodes/1</guid>
+    </item>
+    <item>
+      <title>Who told Edge to look back?</title>
+      <link>https://saga.prefect.ltd/journal/second-switch</link>
+      <description>After we stopped at the second switch, Edge turned his head. We wanted to know if the next button press had triggered the movement.</description>
+      <guid isPermaLink="false">https://saga.prefect.ltd/journal/second-switch</guid>
+    </item>
+    <item>
+      <title>Where did the 85th draw go?</title>
+      <link>https://saga.prefect.ltd/journal/one-more-draw</link>
+      <description>The camera can change how much damage a laser does. Both routines read the same sequence of random numbers.</description>
+      <guid isPermaLink="false">https://saga.prefect.ltd/journal/one-more-draw</guid>
+    </item>
+    <item>
+      <title>What moves the banners?</title>
+      <link>https://saga.prefect.ltd/journal/forked-tips</link>
+      <description>Hover over the ledge. The banner keeps moving even when the dragon stands still in the air.</description>
+      <guid isPermaLink="false">https://saga.prefect.ltd/journal/forked-tips</guid>
+    </item>
+    <item>
+      <title>Shown · 01 Boot, title and opening movies</title>
+      <link>https://saga.prefect.ltd/roadmap</link>
+      <description>Episodes 1 and 2 follow the first Dreamcast boot through the title sequence and into the opening films. We compared aspect ratios, texture detail and 30 fps playback. First boot · 30 fps comparison</description>
+      <guid isPermaLink="false">azel-01-Shown</guid>
+    </item>
+    <item>
+      <title>Shown · 02 A Lost Saga and the visual archive</title>
+      <link>https://saga.prefect.ltd/roadmap</link>
+      <description>Episode 3 brings the films together. The project archive indexes 80,651 source frames from the four discs, so we can return to the same shot when testing a change. Read the studies · See the film</description>
+      <guid isPermaLink="false">azel-02-Shown</guid>
+    </item>
+    <item>
+      <title>Shown · 03 The ruins and first flight</title>
+      <link>https://saga.prefect.ltd/roadmap</link>
+      <description>Walk through the ruins, take the lift and fly above the excavation. Episode 4 slows down for a small detail that gives the place life, the split tips of the banners catching the wind. Watch Episode 4</description>
+      <guid isPermaLink="false">azel-03-Shown</guid>
+    </item>
+    <item>
+      <title>Shown · 04 Eight battle lessons</title>
+      <link>https://saga.prefect.ltd/roadmap</link>
+      <description>Episode 5 compares the Saturn 3D Control Pad and Dreamcast controller. Across 51 simulation runs, all 221 recorded enemy HP changes matched. The paired emulator runs still showed a roughly 33 ms delay entering laser commands. Watch Episode 5</description>
+      <guid isPermaLink="false">azel-04-Shown</guid>
+    </item>
+    <item>
+      <title>Shown · 05 Save, return and refine the camera</title>
+      <link>https://saga.prefect.ltd/roadmap</link>
+      <description>Episode 6 follows the camera through the canyon, then takes a save from the first Ancient Device through a cold boot. Watch the save and Continue test in Flycast ↗</description>
+      <guid isPermaLink="false">azel-05-Shown</guid>
+    </item>
+    <item>
+      <title>Shown · 06 Dreamcast and Dream Mode</title>
+      <link>https://saga.prefect.ltd/roadmap</link>
+      <description>Episode 6 compares the standard Dreamcast port, labeled Enhanced in the menu, with Dream Mode. In the first Pattergo encounter, the Dream Mode camera circles the flock while targeting keeps the same four sectors.</description>
+      <guid isPermaLink="false">azel-06-Shown</guid>
+    </item>
+    <item>
+      <title>Planned · 07 Finish Disc 1 and test on hardware</title>
+      <link>https://saga.prefect.ltd/roadmap</link>
+      <description>Connect the playable sections into an uninterrupted route. Test loading, frame timing, controller input, movies and VMU recovery on a physical Dreamcast using small CD-R builds.</description>
+      <guid isPermaLink="false">azel-07-Planned</guid>
+    </item>
+    <item>
+      <title>Planned · 08 Discs 2–4 and a portable core</title>
+      <link>https://saga.prefect.ltd/roadmap</link>
+      <description>Carry saves through all three disc changes. Keep simulation code portable and test it independently of the Dreamcast renderer. The longer-term goal is a reproducible source release.</description>
+      <guid isPermaLink="false">azel-08-Planned</guid>
+    </item>
+    <item>
+      <title>Planned · 09 Four story films and a physical edition</title>
+      <link>https://saga.prefect.ltd/roadmap</link>
+      <description>One film per disc would connect the cinematics with gameplay and key battles. The physical design goal is a four-disc case with illustrated sleeves and printed discs. Media capacity, production and permissions remain open questions.</description>
+      <guid isPermaLink="false">azel-09-Planned</guid>
+    </item>
+    <item>
+      <title>Planned · 10 Dream Mode scenery and real-time cinematics</title>
+      <link>https://saga.prefect.ltd/roadmap</link>
+      <description>Start with the ruins lift. In the film, a bevel along the rim catches the light. We’ll use details like this to refine the scenery and characters, guided by the visual archive and developer interviews.</description>
+      <guid isPermaLink="false">azel-10-Planned</guid>
+    </item>
+  </channel>
+</rss>

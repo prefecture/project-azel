@@ -1,0 +1,19 @@
+#!/bin/sh
+set -eu
+node_bin=$(git config --get azel.nodebin || true)
+if test -n "$node_bin"; then export PATH="$node_bin:$PATH"; fi
+local_lh=$(git config --get azel.lighthouse || true)
+if test -x "$local_lh"; then export LIGHTHOUSE="$local_lh"; fi
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+while read -r ref sha target old; do
+ [ "$target" = refs/heads/main ] || continue
+ git archive "$sha" > "$tmp/version.tar"
+ tar xf "$tmp/version.tar" -C "$tmp"
+ (
+ cd "$tmp"
+ python3 .tools/build.py
+ git --git-dir="$OLDPWD/.git" --work-tree="$tmp" diff --exit-code "$sha" -- episodes compare journal feed.xml sitemap.xml
+ python3 .tools/check.py
+ )
+done
