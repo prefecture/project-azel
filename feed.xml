@@ -96,25 +96,43 @@
       <guid isPermaLink="false">azel-06-Shown</guid>
     </item>
     <item>
-      <title>Planned · 07 Finish Disc 1 and test on hardware</title>
+      <title>Active · 07 Beyond the Excavation</title>
       <link>https://saga.prefect.ltd/roadmap</link>
-      <description>Connect the playable sections into an uninterrupted route. Test loading, frame timing, controller input, movies and VMU recovery on a physical Dreamcast using small CD-R builds.</description>
-      <guid isPermaLink="false">azel-07-Planned</guid>
+      <description>We took the Episode 6 save into Excavation Site 4 in Flycast, fought the first flock and collected a Dinys Chip. After saving at the second Ancient Device and restarting, we found the chip still in the bag.</description>
+      <guid isPermaLink="false">azel-07-Active</guid>
     </item>
     <item>
-      <title>Planned · 08 Discs 2–4 and a portable core</title>
+      <title>Planned · 08 Into the World</title>
+      <link>https://saga.prefect.ltd/roadmap</link>
+      <description>Follow the route out of the excavation. Learn how the next enemy formation heals, carry experience and equipment between encounters, and face the first boss.</description>
+      <guid isPermaLink="false">azel-world-Planned</guid>
+    </item>
+    <item>
+      <title>Planned · 09 A Living World</title>
+      <link>https://saga.prefect.ltd/roadmap</link>
+      <description>Bring the first town to life. Talk to residents, trade at shops and see how the dragon changes as the journey continues.</description>
+      <guid isPermaLink="false">azel-town-Planned</guid>
+    </item>
+    <item>
+      <title>Planned · 10 Disc 1 from start to finish</title>
+      <link>https://saga.prefect.ltd/roadmap</link>
+      <description>Play from New Game to the Disc 2 prompt on Dreamcast. Every required battle, conversation, movie and area transition should work in sequence.</description>
+      <guid isPermaLink="false">azel-disc1-Planned</guid>
+    </item>
+    <item>
+      <title>Planned · 11 Discs 2–4 and a portable core</title>
       <link>https://saga.prefect.ltd/roadmap</link>
       <description>Carry saves through all three disc changes. Keep simulation code portable and test it independently of the Dreamcast renderer. The longer-term goal is a reproducible source release.</description>
       <guid isPermaLink="false">azel-08-Planned</guid>
     </item>
     <item>
-      <title>Planned · 09 Four story films and a physical edition</title>
+      <title>Planned · 12 Four story films and a physical edition</title>
       <link>https://saga.prefect.ltd/roadmap</link>
       <description>One film per disc would connect the cinematics with gameplay and key battles. The physical design goal is a four-disc case with illustrated sleeves and printed discs. Media capacity, production and permissions remain open questions.</description>
       <guid isPermaLink="false">azel-09-Planned</guid>
     </item>
     <item>
-      <title>Planned · 10 Dream Mode scenery and real-time cinematics</title>
+      <title>Planned · 13 Dream Mode scenery and real-time cinematics</title>
       <link>https://saga.prefect.ltd/roadmap</link>
       <description>Start with the ruins lift. In the film, a bevel along the rim catches the light. We’ll use details like this to refine the scenery and characters, guided by the visual archive and developer interviews.</description>
       <guid isPermaLink="false">azel-10-Planned</guid>

@@ -97,8 +97,22 @@ for key,name,caption in [('Depth-Order','Flying past the flock','Follow the drag
 <i aria-hidden="true"></i><input type="range" value="50" min="0" max="100" aria-label="{name} · Saturn share" data-study="{key}"></div><p>{caption}</p></section>'''
 page('/compare','Compare Saturn and Dreamcast',intro,body+'</div><a href="/episodes/6">Watch the two runs in motion →</a>','/art/episode-6.jpg')
 home=Path('index.html').read_text()
+# The landing pages share the feature and roadmap. Keep route metadata intact.
+start='<section class="feature" id="current">'
+end='<section id="studies">'
+def split_sections(html):
+    a=html.index(start)
+    b=html.index(end,a)
+    return html[:a],html[a:b],html[b:]
+shared=split_sections(home)[1]
+for route in ('current','roadmap','studies','films','movie','type'):
+    page_path=Path(route)/'index.html'
+    before,_,after=split_sections(page_path.read_text())
+    page_path.write_text(before+shared+after)
+# Keep original RSS identities when the longer-term milestones move down.
+guid_keys={'08':'world','09':'town','10':'disc1','11':'08','12':'09','13':'10'}
 for status,num,title,desc in re.findall(r'<details data-status="(\w+)"[^>]*>.*?<strong>(\d+) &nbsp; (.*?)</strong></summary><p>(.*?)</p>',home):
-    item(f'{status} · {num} {unescape(title)}','/roadmap',unescape(re.sub('<.*?>','',desc)),f'azel-{num}-{status}')
+    item(f'{status} · {num} {unescape(title)}','/roadmap',unescape(re.sub('<.*?>','',desc)),f'azel-{guid_keys.get(num,num)}-{status}')
 ET.indent(rss)
 ET.ElementTree(rss).write('feed.xml',encoding='utf-8',xml_declaration=True)
 sm=ET.Element('urlset',xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
