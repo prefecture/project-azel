@@ -155,7 +155,7 @@ async function choose(i){
  play(data.poses&&!matchMedia('(prefers-reduced-motion: reduce)').matches)
 }
 studies.forEach(([key,label],i)=>{
- const b=document.createElement('button')
+ const b=$('picks').children[i]
  b.textContent=label
  b.onclick=()=>{
   const link=new URL(location.href)
@@ -163,7 +163,6 @@ studies.forEach(([key,label],i)=>{
   history.replaceState(null,'',link)
   choose(i)
  }
- $('picks').append(b)
 })
 let last=0
 function animate(ms){

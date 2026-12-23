@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><base href="/studies/models/"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preload" as="script" href="viewer.js?v=3">
 <title>3D Character Studies — Project Azel</title>
 <meta name="description" content="Rotate Edge, Azel and the dragon from Panzer Dragoon Saga and compare the Saturn models with the original films.">
 <meta name="author" content="Ure Prefect">
@@ -65,13 +66,15 @@ a{color:var(--gold);text-decoration:none}header img{display:block}
 .foot span{font-size:18px;color:var(--quiet)}
 @media(max-width:600px){header span{display:none}.head{position:static;padding:10px 14px 0;display:flex;align-items:center;gap:14px}#picks button{font-size:16px;padding:7px}#picks{gap:4px}.tools button{font-size:16px;padding:7px}}
 
+
+.head h1{min-height:1.2em}#counts{min-height:1.35em}
 </style><link rel="alternate" type="application/rss+xml" title="Project Azel" href="/feed.xml"><script defer src="/analytics.js?v=3"></script></head><body>
 <header><a href="/"><img src="/prefect.svg" width="125" alt="Project Azel home"></a><span>Project Azel</span><a href="/studies">← Studies</a></header>
-<main><nav aria-label="Character studies"><div id="picks"></div></nav>
+<main><nav aria-label="Character studies"><div id="picks"><button>Edge</button><button>Dragon</button><button>Edge + Dragon</button><button>Azel</button></div></nav>
 <section>
 <div class="stage"><div class="head"><small id="number"></small><h1 id="title"></h1></div>
 <canvas width="840" height="630" id="view" tabindex="0" aria-label="Rotate with drag or arrows. Use the wheel or plus and minus to zoom."></canvas>
-<div class="tools"><button id="motion">Pause</button><button id="wire" aria-pressed="false">Wireframe</button><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="reset">Reset</button></div></div>
+<div class="tools"><button id="motion" hidden>Pause</button><button id="wire" aria-pressed="false">Wireframe</button><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="reset">Reset</button></div></div>
 <aside>
 <div class="row"><small>Film reference</small></div>
 <img id="still" fetchpriority="high" alt="">
@@ -83,4 +86,4 @@ a{color:var(--gold);text-decoration:none}header img{display:block}
 </section>
 <div class="foot"><div><small id="source"></small><div id="counts" role="status"></div></div><span>Drag to rotate · Scroll to zoom</span></div>
 <details><summary>About the models</summary><p>These studies pair Sega Saturn game geometry with selected frames from the original films. We reconstructed the poses and lighting for this viewer. Wireframe traces the original polygon boundaries.</p></details>
-<p><a href="/compare">Compare Saturn and Dreamcast →</a></p></main><script src="viewer.js?v=2"></script></body></html>
+<p><a href="/compare">Compare Saturn and Dreamcast →</a></p></main><script src="viewer.js?v=3"></script></body></html>
