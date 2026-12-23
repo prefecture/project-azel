@@ -98,13 +98,13 @@
     <item>
       <title>Active · 07 Beyond the Excavation</title>
       <link>https://saga.prefect.ltd/roadmap</link>
-      <description>We took the Episode 6 save into Excavation Site 4 in Flycast, fought the first flock and collected a Dinys Chip. After saving at the second Ancient Device and restarting, we found the chip still in the bag.</description>
+      <description>We flew from the Episode 6 save into Excavation Site 4, beat the first flock and collected a Dinys Chip. After saving at the second Ancient Device and restarting Flycast, the chip was still in the bag.</description>
       <guid isPermaLink="false">azel-07-Active</guid>
     </item>
     <item>
       <title>Planned · 08 Into the World</title>
       <link>https://saga.prefect.ltd/roadmap</link>
-      <description>Follow the route out of the excavation. Learn how the next enemy formation heals, carry experience and equipment between encounters, and face the first boss.</description>
+      <description>Take what we learned from the two flocks into the first boss fight. Carry health, experience, items and equipment from one encounter to the next as we leave the excavation.</description>
       <guid isPermaLink="false">azel-world-Planned</guid>
     </item>
     <item>
@@ -116,13 +116,13 @@
     <item>
       <title>Planned · 10 Disc 1 from start to finish</title>
       <link>https://saga.prefect.ltd/roadmap</link>
-      <description>Play from New Game to the Disc 2 prompt on Dreamcast. Every required battle, conversation, movie and area transition should work in sequence.</description>
+      <description>Disc 1 is the first full test of the engine. Play from New Game to the Disc 2 prompt on Dreamcast, with every required battle, conversation, movie and area transition in sequence.</description>
       <guid isPermaLink="false">azel-disc1-Planned</guid>
     </item>
     <item>
-      <title>Planned · 11 Discs 2–4 and a portable core</title>
+      <title>Planned · 11 One engine across Discs 2–4</title>
       <link>https://saga.prefect.ltd/roadmap</link>
-      <description>Carry saves through all three disc changes. Keep simulation code portable and test it independently of the Dreamcast renderer. The longer-term goal is a reproducible source release.</description>
+      <description>We compared the four US Saturn discs. They share 54 byte-for-byte identical program files, including 26 battle programs and 12 field programs. How far can the Disc 1 engine take us?</description>
       <guid isPermaLink="false">azel-08-Planned</guid>
     </item>
     <item>
