@@ -36,6 +36,8 @@ def page(path,title,desc,body,poster='/project-azel.jpg',schema=None):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{title}">
 <meta name="twitter:description" content="{desc}"><meta name="twitter:image" content="{root+poster}">
 <script type="application/ld+json">{ld}</script>
+<link rel="preload" href="/SagaScreenClean-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/SagaText-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/archive.css">
 <script>if(location.pathname.endsWith('/'))history.replaceState(null,'',location.pathname.slice(0,-1)+location.search+location.hash)</script>
 <script defer src="/archive.js"></script><script defer src="/analytics.js?v=3"></script>
@@ -62,9 +64,10 @@ for ep in reversed(episodes):
         assert t>last
         last=t
         chapters+=f'<a href="{url}?t={t}" data-start="{t}"><time datetime="PT{t}S">{stamp}</time>{esc(name)}</a>'
-    links={3:'<a href="/movie">The theatrical poster</a>',6:'<a href="/compare">Compare frames</a>'}.get(n,'<a href="/journal">Development journal</a>')
+    responsive = f'srcset="/episode{n}-480.webp 480w, /episode{n}-960.webp 960w, {img} 1280w" sizes="(max-width: 600px) 90vw, 1120px"' if n in (6,7) else ''
+    links={7:'<a href="/research">Research and credits</a>',3:'<a href="/movie">The theatrical poster</a>',6:'<a href="/compare">Compare frames</a>'}.get(n,'<a href="/journal">Development journal</a>')
     page(path,label,ep['description'],f'''<small>Panzer Dragoon Saga / Episode {n:02}</small><h1>{esc(title)}</h1><p>{esc(ep['description'])}</p>
-<a class="screen" data-video="{video}" href="{url}" aria-label="Play {esc(title)}"><img src="{img}" width="1280" height="720" alt=""><span>▶ Play episode</span></a>
+<a class="screen" data-video="{video}" href="{url}" aria-label="Play {esc(title)}"><img fetchpriority="high" {responsive} src="{img}" width="1280" height="720" alt=""><span>▶ Play episode</span></a>
 <div class="links"><a href="{url}">Watch on YouTube ↗</a>{links}</div>
 <div class="split"><section><small>Port notes</small><h2>{esc(ep['heading'])}</h2><p>{esc(ep['note'])}</p><a href="/episodes">All episodes</a></section>
 <section class="chapters"><h2>Chapters</h2>{chapters}</section></div>''',img,
@@ -91,9 +94,10 @@ page('/journal','Development journal','Read the Saturn observations, tests and u
 intro='Drag the divider or use the arrow keys. These pairs come from the Episode 6 comparison captures. Camera positions and animation phases can differ.'
 body=f'<small>Episode 06 / Frame studies</small><h1>Saturn and Dreamcast</h1><p>{intro}</p><div class="split">'
 for key,name,caption in [('Depth-Order','Flying past the flock','Follow the dragon’s wing across the nearest enemy. Which silhouette stays in front as the camera turns?'),('Switch-Lighting','Inside the ruins','Look at the green inset beside Edge. Follow the light from the cap down into the stone.')]:
+    priority='fetchpriority="high"' if key=='Depth-Order' else 'loading="lazy"'
     body+=f'''<section><h2>{name}</h2><div class="legend"><span>Sega Saturn</span><span>Dreamcast</span></div>
-<div class="compare"><img src="/art/{key}-0.webp" width="640" height="480" alt="{name} on Saturn">
-<img src="/art/{key}-640.webp" width="640" height="480" alt="{name} on Dreamcast">
+<div class="compare"><img {priority} src="/art/{key}-0.webp" width="640" height="480" alt="{name} on Saturn">
+<img {priority} src="/art/{key}-640.webp" width="640" height="480" alt="{name} on Dreamcast">
 <i aria-hidden="true"></i><input type="range" value="50" min="0" max="100" aria-label="{name} · Saturn share" data-study="{key}"></div><p>{caption}</p></section>'''
 page('/compare','Compare Saturn and Dreamcast',intro,body+'</div><a href="/episodes/6">Watch the two runs in motion →</a>','/art/episode-6.jpg')
 page('/research','Panzer Dragoon Saga research and credits',

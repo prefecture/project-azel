@@ -58,7 +58,7 @@ assert lh,'Install lighthouse@12.8.2 or set LIGHTHOUSE'
 server=ThreadingHTTPServer(('127.0.0.1',0),Server)
 threading.Thread(target=server.serve_forever,daemon=True).start()
 with tempfile.TemporaryDirectory() as tmp:
- for path in ['','episodes/6/','compare/','journal/','research/','studies/models/']:
+ for path in ['','episodes/6/','episodes/7/','compare/','journal/','research/','studies/models/']:
   output=Path(tmp)/'result.json'
   subprocess.run([lh,f'http://127.0.0.1:{server.server_port}/'+path,'--quiet','--only-categories=performance,accessibility,best-practices,seo','--chrome-flags=--headless=new --no-first-run --no-default-browser-check','--output=json','--output-path='+str(output)],check=True)
   result=json.loads(output.read_text())

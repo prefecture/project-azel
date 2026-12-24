@@ -514,5 +514,99 @@
         "PREFECT"
       ]
     ]
+  },
+  {
+    "number": 7,
+    "video": "Kzeyv7PGHG8",
+    "title": "Field 948",
+    "heading": "Which height counts?",
+    "description": "A single change to the order of a collision check sends the dragon off course. Follow the Saturn flight audit, eight battle lessons and a cold boot on Dreamcast in Flycast.",
+    "note": "We moved one height check past the moment the wall pushes the dragon away. The first difference showed up at field 948. By field 3,998 the gap was 3.95 game units. Reading the height before the push restored all 2,000 positions on that route. The camera still needs a separate test.",
+    "chapters": [
+      [
+        "00:00",
+        "Field 948"
+      ],
+      [
+        "00:29",
+        "Why the roadmap changed"
+      ],
+      [
+        "01:46",
+        "Two controllers and an empty card"
+      ],
+      [
+        "04:38",
+        "The flight test"
+      ],
+      [
+        "08:57",
+        "Missing the save by seven units"
+      ],
+      [
+        "11:36",
+        "The silent canyon"
+      ],
+      [
+        "12:28",
+        "Meeting the Captain on Saturn"
+      ],
+      [
+        "16:23",
+        "Half a megabyte short"
+      ],
+      [
+        "17:00",
+        "Through the gate"
+      ],
+      [
+        "18:59",
+        "All eight lessons"
+      ],
+      [
+        "21:56",
+        "Homing Mine"
+      ],
+      [
+        "22:41",
+        "The remaining lessons"
+      ],
+      [
+        "23:11",
+        "The first real fight"
+      ],
+      [
+        "24:32",
+        "Six hits on two clocks"
+      ],
+      [
+        "26:52",
+        "Dinys Chip and a cold boot"
+      ],
+      [
+        "28:32",
+        "Back under the bridge"
+      ],
+      [
+        "29:15",
+        "The healer and the canyon"
+      ],
+      [
+        "30:14",
+        "One beat too long"
+      ],
+      [
+        "30:51",
+        "One point left"
+      ],
+      [
+        "32:58",
+        "Hands off"
+      ],
+      [
+        "35:37",
+        "Where the match ends"
+      ]
+    ]
   }
 ]
