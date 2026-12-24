@@ -111,7 +111,7 @@ for route in ('current','roadmap','studies','films','movie','type'):
     page_path.write_text(before+shared+after)
 # Keep original RSS identities when the longer-term milestones move down.
 guid_keys={'08':'world','09':'town','10':'disc1','11':'08','12':'09','13':'10'}
-for status,num,title,desc in re.findall(r'<details data-status="(\w+)"[^>]*>.*?<strong>(\d+) &nbsp; (.*?)</strong></summary><p>(.*?)</p>',home):
+for status,num,title,desc in re.findall(r'<details data-status="(\w+)"[^>]*>.*?<strong>(\d+) &nbsp; (.*?)</strong></summary>\s*<p>(.*?)</p>',home):
     item(f'{status} · {num} {unescape(title)}','/roadmap',unescape(re.sub('<.*?>','',desc)),f'azel-{guid_keys.get(num,num)}-{status}')
 ET.indent(rss)
 ET.ElementTree(rss).write('feed.xml',encoding='utf-8',xml_declaration=True)

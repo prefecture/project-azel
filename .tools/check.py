@@ -36,6 +36,7 @@ assert seen==urls
 items=ET.parse('feed.xml').findall('.//item')
 assert len(set(i.findtext('guid') for i in items))==len(items)>=len(json.load(open('.tools/episodes.json')))
 for i in items:assert i.findtext('link') in urls|{base+'roadmap'}
+assert sum(i.findtext('link')==base+'roadmap' for i in items)==Path('index.html').read_text().count('<details data-status='), 'Missing roadmap entry in RSS'
 for js in Path().rglob('*.js'):subprocess.run(['node','--check',js],check=True)
 print(len(urls),'canonical URLs,',len(items),'feed entries, metadata, internal links and scripts passed',flush=True)
 if '--static' in sys.argv:sys.exit()

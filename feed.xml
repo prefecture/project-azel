@@ -98,7 +98,7 @@
     <item>
       <title>Active · 07 Beyond the Excavation</title>
       <link>https://saga.prefect.ltd/roadmap</link>
-      <description>First, a full 1:1 audit. We’re checking everything we’ve ported through Episode 6 against the Saturn original. We’ll restore parity before we fly farther into the excavation.</description>
+      <description>What happens when the dragon clips a canyon wall? Saturn reads the dragon’s height before pushing it away. In a test build we moved that check just past the collision. The first difference appeared at field 948. By field 3,998 the dragon had drifted nearly four game units off course.</description>
       <guid isPermaLink="false">azel-07-Active</guid>
     </item>
     <item>
