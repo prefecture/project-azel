@@ -13,7 +13,7 @@ while read -r ref sha target old; do
  (
  cd "$tmp"
  python3 .tools/build.py
- git --git-dir="$OLDPWD/.git" --work-tree="$tmp" diff --exit-code "$sha" -- episodes compare journal feed.xml sitemap.xml
+ git --git-dir="$OLDPWD/.git" --work-tree="$tmp" diff --exit-code "$sha" -- episodes compare journal research feed.xml sitemap.xml
  python3 .tools/check.py
  )
 done

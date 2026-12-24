@@ -40,7 +40,7 @@ def page(path,title,desc,body,poster='/project-azel.jpg',schema=None):
 <script>if(location.pathname.endsWith('/'))history.replaceState(null,'',location.pathname.slice(0,-1)+location.search+location.hash)</script>
 <script defer src="/archive.js"></script><script defer src="/analytics.js?v=3"></script>
 </head><body><header><a href="/"><img src="/prefect.svg" width="693" height="126" alt="Project Azel home"></a>
-<nav><a href="/episodes">Episodes</a><a href="/journal">Journal</a><a href="/compare">Compare</a><a href="/roadmap">Roadmap</a></nav></header>
+<nav><a href="/episodes">Episodes</a><a href="/journal">Journal</a><a href="/compare">Compare</a><a href="/roadmap">Roadmap</a><a href="/research">Research</a></nav></header>
 <main>{body}</main><footer><span>Ure Prefect · Independent of Sega</span><a href="/studies/models">3D studies</a><a href="/feed.xml">RSS feed</a><a href="https://prefect.ltd">prefect.ltd ↗</a></footer></body></html>
 ''')
 def seconds(stamp):
@@ -96,6 +96,9 @@ for key,name,caption in [('Depth-Order','Flying past the flock','Follow the drag
 <img src="/art/{key}-640.webp" width="640" height="480" alt="{name} on Dreamcast">
 <i aria-hidden="true"></i><input type="range" value="50" min="0" max="100" aria-label="{name} · Saturn share" data-study="{key}"></div><p>{caption}</p></section>'''
 page('/compare','Compare Saturn and Dreamcast',intro,body+'</div><a href="/episodes/6">Watch the two runs in motion →</a>','/art/episode-6.jpg')
+page('/research','Panzer Dragoon Saga research and credits',
+     'Explore the community projects, Sega Saturn manuals and developer interviews behind Project Azel’s reconstruction of Panzer Dragoon Saga.',
+     Path('.tools/research.html').read_text())
 home=Path('index.html').read_text()
 # The landing pages share the feature and roadmap. Keep route metadata intact.
 start='<section class="feature" id="current">'

@@ -39,3 +39,9 @@ section,article{border-top:1px solid var(--line);margin-top:38px;padding-top:30p
 article{max-width:780px}
 @media(max-width:850px){.tiles{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}}
 @media(max-width:600px){.tiles{grid-template-columns:1fr}header{gap:12px}header img{width:108px}nav{gap:.7em;font-size:18px}main{padding-top:24px}.chapters a{grid-template-columns:5em 1fr}}
+.shelves{justify-content:flex-start;border-block:1px solid var(--line);padding:16px 0;margin:32px 0;color:#94e3d8;gap:12px 28px}
+.shelves ~ section{scroll-margin-top:20px;padding-top:16px}
+.shelves ~ section + section{border-top:1px solid var(--line)}
+.shelves ~ section article{overflow-wrap:anywhere}
+.shelves ~ section h3 a{text-decoration:underline;text-decoration-color:#80cfc3;text-decoration-thickness:1px}
+.shelves ~ section h3 a:hover{color:#94e3d8}

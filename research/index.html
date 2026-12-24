@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panzer Dragoon Saga research and credits · Project Azel</title><meta name="description" content="Explore the community projects, Sega Saturn manuals and developer interviews behind Project Azel’s reconstruction of Panzer Dragoon Saga.">
+<link rel="canonical" href="https://saga.prefect.ltd/research"><meta name="author" content="Ure Prefect">
+<meta name="theme-color" content="#0c0c14"><meta name="robots" content="max-image-preview:large">
+<link rel="icon" href="/favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Project Azel" href="/feed.xml">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Project Azel">
+<meta property="og:title" content="Panzer Dragoon Saga research and credits · Project Azel"><meta property="og:description" content="Explore the community projects, Sega Saturn manuals and developer interviews behind Project Azel’s reconstruction of Panzer Dragoon Saga.">
+<meta property="og:url" content="https://saga.prefect.ltd/research"><meta property="og:image" content="https://saga.prefect.ltd/project-azel.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Panzer Dragoon Saga research and credits · Project Azel">
+<meta name="twitter:description" content="Explore the community projects, Sega Saturn manuals and developer interviews behind Project Azel’s reconstruction of Panzer Dragoon Saga."><meta name="twitter:image" content="https://saga.prefect.ltd/project-azel.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "url": "https://saga.prefect.ltd/research", "image": "https://saga.prefect.ltd/project-azel.jpg", "description": "Explore the community projects, Sega Saturn manuals and developer interviews behind Project Azel’s reconstruction of Panzer Dragoon Saga.", "@type": "WebPage", "name": "Panzer Dragoon Saga research and credits · Project Azel"}</script>
+<link rel="stylesheet" href="/archive.css">
+<script>if(location.pathname.endsWith('/'))history.replaceState(null,'',location.pathname.slice(0,-1)+location.search+location.hash)</script>
+<script defer src="/archive.js"></script><script defer src="/analytics.js?v=3"></script>
+</head><body><header><a href="/"><img src="/prefect.svg" width="693" height="126" alt="Project Azel home"></a>
+<nav><a href="/episodes">Episodes</a><a href="/journal">Journal</a><a href="/compare">Compare</a><a href="/roadmap">Roadmap</a><a href="/research">Research</a></nav></header>
+<main><small>Saturn archive / Research and credits</small>
+<h1>Recovering Panzer Dragoon Saga</h1>
+<p>Team Andromeda made the game. Sega published it in 1998. The people below have spent years documenting its history, taking its programs apart and finding new ways to run them.</p>
+<p>Our aim is to reconstruct readable Saturn source. We use the Dreamcast port to test what we think we’ve learned.</p>
+<nav class="shelves" aria-label="Research sections"><a href="#projects">Community projects</a><a href="#manuals">Saturn manuals</a><a href="#history">Oral history</a><a href="#checks">Our checks</a></nav>
+<section id="projects"><small>01 / Code and tools</small><h2>Community projects</h2>
+<div class="tiles">
+<article><small>yaz0r and contributors</small><h3><a href="https://github.com/yaz0r/Azel">Azel ↗</a></h3><p>A C++ reconstruction of parts of the Saturn game. Start with the battle engine to see how a formation can request a camera move. We checked its camera and damage display findings against the US game.</p></article>
+<article><small>Aeonitis</small><h3><a href="https://github.com/Aeonitis/Reverse-Engineer-Azel">Reverse-Engineer-Azel ↗</a></h3><p>A guide to exploring Disc 1 with Ghidra. The file inventory and notes on MENUEN.PRG give researchers a starting point for tracing a menu back to its instructions.</p></article>
+<article><small>devMiyax / Yaba Sanshiro</small><h3><a href="https://www.yabasanshiro.com/pds-recompile">Panzer Dragoon Trilogy for PC ↗</a></h3><p>A builder that uses your own discs to create PC versions through recompilation. It offers another way to study the game in motion. We haven’t tested its accuracy.</p></article>
+</div></section>
+<section id="manuals"><small>02 / Hardware</small><h2>Saturn manuals</h2><p>Sega wrote these manuals. Infochunk hosts the English editions linked here.</p>
+<div class="split">
+<article><small>VDP1 User’s Manual · §5.3</small><h3><a href="https://www.infochunk.com/saturn/segahtml_en/hard/vdp1/hon/p05_30.htm">Gouraud shading tables ↗</a></h3><p>How four corner values change the color of a textured shape. This explains how a single set of digits can show a hit in white and healing in green.</p></article>
+<article><small>Sound Driver Guide v2.10 · §2</small><h3><a href="https://www.infochunk.com/saturn/segahtml_en/sndt/prog/drve/sndctrl.htm">Sound control ↗</a></h3><p>How the driver, sound memory map and banks fit together. We found the compiled SDDRVS.TSK driver on Disc 1. Its filename alone can’t tell us which version shipped.</p></article>
+</div></section>
+<section id="history"><small>03 / People and records</small><h2>What happened to the source?</h2>
+<p>Accounts differ on what survived. We haven’t found an authenticated public release of Team Andromeda’s source code.</p>
+<div class="tiles">
+<article><small>Ben Lindbergh · The Ringer · 2018</small><h3><a href="https://www.theringer.com/2018/01/29/video-games/1998-video-games-panzer-dragoon-saga-missing-masterpiece">The Ruinous Road of Gaming’s Missing Masterpiece ↗</a></h3><p>Interviews with the team behind Saga and reporting on the loss of the source during Sega’s restructuring.</p></article>
+<article><small>Yukio Futatsugi and Kentaro Yoshida</small><h3><a href="https://media.gdcvault.com/gdc2019/presentations/yukio_futatsugi_Panzer%20Dragoon.pdf">Classic Game Postmortem ↗</a></h3><p>The developers’ GDC 2019 slides cover the three Saturn games and the decisions that shaped them. PDF hosted by GDC Vault.</p></article>
+<article><small>Solo Wing · Panzer Dragoon Legacy · 2019</small><h3><a href="https://panzerdragoonlegacy.com/news/how-panzer-dragoon-defined-the-sega-saturn-era">How Panzer Dragoon Defined the Sega Saturn Era ↗</a></h3><p>Solo Wing heard a hint in the conference Q&amp;A that the code might have resurfaced. The account leaves open what was found and where it is today.</p></article>
+</div></section>
+<section id="checks"><small>04 / Project Azel field notes</small><h2>From a lead to a test</h2>
+<p>These are our checks on the US Disc 1 release, DW0575. The function names in the community reconstruction are working interpretations.</p>
+<div class="split">
+<article><small>26 battle programs</small><h3>Why healing numbers turn green</h3><p>We followed yaz0r’s digit table into the Saturn programs. Its address changes between battles, but the same 272 bytes appear once in each of the 26 programs we checked. A negative amount selects the green shading entry and the game draws its magnitude.</p></article>
+<article><small>Two Saturn recordings</small><h3>When the camera starts moving</h3><p>In both Homing Mine tests we first saw a camera task with preset 8 twelve video fields after the input. The mine launched at field 28 in one run and 30 in the other. That narrows the search for the delay to the interval before launch.</p></article>
+</div><p>Explore the <a href="/journal">development journal</a> or <a href="/compare">compare Saturn and Dreamcast frames</a>.</p></section>
+</main><footer><span>Ure Prefect · Independent of Sega</span><a href="/studies/models">3D studies</a><a href="/feed.xml">RSS feed</a><a href="https://prefect.ltd">prefect.ltd ↗</a></footer></body></html>
